@@ -12,7 +12,7 @@
 
 ## Overview
 
-Foundation-model agents can direct robot behavior, build robotics workflows, and revise systems from feedback. This collection follows the framework of our forthcoming paper, **Agents that Act, Build, and Evolve: A Unified Framework and Platform for Agentic Robotics**.
+Foundation-model agents can direct robot behavior, build robotics workflows, and revise systems from feedback. This collection follows the framework of our paper, [**RoboAgentLab: A Taxonomy and Open Research Platform for Agentic Robotics Across Acting, Building, and Evolving**](https://arxiv.org/abs/2611.39431).
 
 The three reading lists group works by the decisions made by the agent. A work can appear more than once when its configurations differ.
 
