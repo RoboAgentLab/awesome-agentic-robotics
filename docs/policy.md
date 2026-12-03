@@ -547,6 +547,7 @@ GALATEA is included for deployment-time video motion planning through a fixed le
 | [THEA: Towards the Harness of Embodied Agents](https://arxiv.org/abs/2608.11246) | 2026 | Paper | <a href="https://github.com/EIT-HAI/Thea"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [TypeGo: An OS Runtime for Embodied Agents](https://arxiv.org/abs/2607.05482) | 2026 | Paper | — |
 | [VLM-DEWM: Dynamic External World Model for Verifiable and Resilient Vision-Language Planning in Manufacturing](https://arxiv.org/abs/2602.15549) | 2026 | Paper | — |
+| [WB-RSI: Recursive Self-Improvement for Humanoid Whole-Body Manipulation through World-Model Planning and Active Perception](https://arxiv.org/abs/2611.41697v1) | 2026 | Paper · [Project](https://ytydt-reuz.github.io/WB-RSI-Website/) | — |
 | [WCM: World-Cognition Model for Generalizable Human-Robot Interaction](https://arxiv.org/html/2607.22999v1) | 2026 | Paper | — |
 | [WAA: World Action Agent: Harnessing VLMs for Robot Manipulation via World Action Rehearsal](https://arxiv.org/abs/2609.29964) | 2026 | Paper | — |
 | [ROSA: Enabling Novel Mission Operations and Interactions with ROSA: The Robot Operating System Agent](https://doi.org/10.1109/aero63441.2025.11068426) | 2025 | Paper · [Project](https://github.com/nasa-jpl/rosa) | <a href="https://github.com/nasa-jpl/rosa"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
