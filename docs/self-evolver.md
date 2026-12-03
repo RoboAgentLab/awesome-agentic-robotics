@@ -106,6 +106,7 @@ An improvement to a tool's internal algorithm differs from a change to its calli
 | [SkillClaw: Collectively Self-Improving Robot Agents](https://github.com/lilyzhng/SkillClaw) | 2026 | Repository | <a href="https://github.com/lilyzhng/SkillClaw"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [SkillComposer: Learning Reusable Skills for Natural-Language Robot Programming](https://arxiv.org/abs/2608.14944) | 2026 | Paper | — |
 | [SUN: Agentic Robot Policy Learning with Persistent Task Programs](https://arxiv.org/abs/2608.31167) | 2026 | Paper | — |
+| [TensorOrbit: Bringing Physical Reality into the Tensor World](https://www.tensorworld.com/blog/orbit/v1.0/) | 2026 | Technical report | — |
 | [The Trinity: Capability-Driven Recursive Self-Improvement for Multimodal Agents](https://arxiv.org/abs/2610.36077) | 2026 | Paper · [Project](https://trinity-rsi.github.io/) | <a href="https://github.com/InfRec-Cardinal/The-Trinity"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [X-Harness: Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents](https://arxiv.org/abs/2611.34778) | 2026 | Paper | <a href="https://github.com/google-research/x-as-policies"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [VLCP: Vision Language Control Policy Closed-Loop Code Replanning for Robot Manipulation](https://arxiv.org/abs/2608.16978) | 2026 | Paper | — |
