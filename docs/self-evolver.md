@@ -41,6 +41,7 @@ An improvement to a tool's internal algorithm differs from a change to its calli
 | [ACE-CaP-0: Real-World Code-as-Policies in the Era of Experience](https://arxiv.org/abs/2611.16872) | 2026 | Paper · [Project](https://acerobotics2025.github.io/ACE-CaP/) | — |
 | [AOR: Act-Observe-Rewrite: Multimodal Coding Agents as In-Context Policy Learners for Robot Manipulation](https://arxiv.org/abs/2603.04466) | 2026 | Paper | — |
 | [AdaRSI: On-Demand Recursive Self-Improvement for Embodied Agents](https://arxiv.org/abs/2610.20474) | 2026 | Paper | — |
+| [Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates](https://xinyuezhu.com/agentic-data-curation/paper.pdf) | 2026 | Paper · [Project](https://xinyuezhu.com/agentic-data-curation/) · [Demonstrations](https://huggingface.co/datasets/xinyue-zhu/agentic-data-curation-demos) · [Policy checkpoints](https://huggingface.co/xinyue-zhu/agentic-data-curation) | <a href="https://github.com/XinyueZhuXY/agentic-data-curation"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [Agentic RSR: Real-to-Sim-to-Real through Scene Reconstruction and Execution-Grounded Robot Policies](https://arxiv.org/abs/2610.10479) | 2026 | Paper | — |
 | [ASENA: Self-evolving Agents for Embodied Navigation](https://arxiv.org/abs/2609.39207) | 2026 | Paper | — |
 | [ASPIRE: Agentic /Skills Discovery for Robotics](https://arxiv.org/abs/2607.00272) | 2026 | Paper | <a href="https://github.com/NVlabs/ASPIRE/tree/fa00f0ef2bc1d91d594b9aa502c22133c9f538f7"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
@@ -265,6 +266,7 @@ An improvement to a tool's internal algorithm differs from a change to its calli
 
 | Work | Year | Source | Code |
 | --- | --- | --- | --- |
+| [Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates](https://xinyuezhu.com/agentic-data-curation/paper.pdf) | 2026 | Paper · [Project](https://xinyuezhu.com/agentic-data-curation/) · [Demonstrations](https://huggingface.co/datasets/xinyue-zhu/agentic-data-curation-demos) · [Policy checkpoints](https://huggingface.co/xinyue-zhu/agentic-data-curation) | <a href="https://github.com/XinyueZhuXY/agentic-data-curation"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [Agentic RSR: Real-to-Sim-to-Real through Scene Reconstruction and Execution-Grounded Robot Policies](https://arxiv.org/abs/2610.10479) | 2026 | Paper | — |
 | [ARSTAG: An Agentic Real2Sim2Real System for Task-Specific Robot Data Generation](https://arxiv.org/abs/2609.24563) | 2026 | Paper | — |
 | [BenchMend: Agent-Guided Instruction Repair for Robotics Benchmarks](https://tianqi-zh.github.io/BenchMend/) | 2026 | Project / report | — |
@@ -283,6 +285,7 @@ An improvement to a tool's internal algorithm differs from a change to its calli
 | [SEES: A Self-Evolving Embodied System via Failure-Guided VLA Policy Adaptation](https://arxiv.org/abs/2609.32698) | 2026 | Paper | — |
 | [Self-CriTeach: LLM Self-Teaching and Self-Critiquing for Improving Robotic Planning via Automated Domain Generation](https://proceedings.mlr.press/v306/huang26v.html) | 2026 | Paper | <a href="https://github.com/markli1hoshipu/Plan_LLM"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [SimEX: Simulation-Integrated Robotics AutoResearch](https://arxiv.org/abs/2609.38982) | 2026 | Paper | — |
+| [SimSure: Towards Behavior Guarantees for Interactive 3D Assets](https://arxiv.org/abs/2612.04156) | 2026 | Paper · [Project](https://sjauhri.github.io/simsure/) · [Verification and refinement code](https://github.com/sjauhri/simsure) · [SimSure-100K](https://huggingface.co/collections/3dailab/simsure) | — |
 | [SimWorld Studio: Automatic Environment Generation with Evolving Coding Agent for Embodied Agent Learning](https://arxiv.org/abs/2605.09423) | 2026 | Paper | — |
 | [Skill-Space Shooting: Skill-Space Shooting for Autonomous Robot Policy Improvement](https://arxiv.org/abs/2609.38178) | 2026 | Paper | — |
 | [Adaptive Environment Generation: Towards Adaptive Environment Generation for Training Embodied Agents](https://arxiv.org/abs/2602.06366) | 2026 | Paper | — |
