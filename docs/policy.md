@@ -506,6 +506,7 @@ GALATEA is included for deployment-time video motion planning through a fixed le
 | [OpenETA: ETA: A New Agentic Paradigm for Embodied Tasks](https://arxiv.org/abs/2608.03924) | 2026 | Paper | <a href="https://github.com/OpenMOSS/OpenETA"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [FEIJOA: Task-Driven Grounding and Execution for Mobile Manipulation](https://openreview.net/forum?id=Eq3xq6KZDC) | 2026 | Paper | — |
 | [SPROUT: Generalized Planning Interfaces for Agentic Robotics](https://openreview.net/forum?id=sU18hA2zbD) | 2026 | Paper | — |
+| [Robo-MOPD: Generalizing Agentic Robotics via Multi-Teacher On-Policy Distillation](https://arxiv.org/abs/2611.30997v1) | 2026 | Paper | — |
 | [GR00T 2 Assist: GR00T 2: Scaling Robot Foundation Models for Generalization, Dexterity, and Adaptation](https://research.nvidia.com/labs/gear/gr00t-2/assets/gr00t2_whitepaper.pdf) | 2026 | Technical report · [Project](https://research.nvidia.com/labs/gear/gr00t-2/) | — |
 | [HarnessVLN: Unifying Training-Free Embodied Navigation through an Agent Harness](https://arxiv.org/abs/2609.15195) | 2026 | Paper | — |
 | [HFLEX-EQA: Hierarchical Floorplan-Guided Vision-Language Exploration for Embodied Question Answering](https://arxiv.org/abs/2609.26360v1) | 2026 | Paper | — |
