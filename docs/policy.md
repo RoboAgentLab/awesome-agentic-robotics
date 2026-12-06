@@ -504,6 +504,7 @@ GALATEA is included for deployment-time video motion planning through a fixed le
 | [EMERGE-Policy: A Robot Mind Emerges Beyond a Single Policy](https://arxiv.org/html/2608.29896v1) | 2026 | Paper · [Project](https://emerge-policy.github.io/EMERGE-Policy/) | <a href="https://github.com/EMERGE-Policy/EMERGE-Policy"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [Embodied Tools: Enabling Extensible Embodied Capabilities with Tools](https://arxiv.org/abs/2605.26637) | 2026 | Paper | — |
 | [OpenETA: ETA: A New Agentic Paradigm for Embodied Tasks](https://arxiv.org/abs/2608.03924) | 2026 | Paper | <a href="https://github.com/OpenMOSS/OpenETA"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
+| [Fast-RUA: Post-Training a Real-Time Robot-Use Agent](https://arxiv.org/abs/2612.06021v1) | 2026 | Paper · [Project](https://roboterax.github.io/Fast-RUA/) | <a href="https://github.com/roboterax/Fast-RUA"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [FEIJOA: Task-Driven Grounding and Execution for Mobile Manipulation](https://openreview.net/forum?id=Eq3xq6KZDC) | 2026 | Paper | — |
 | [SPROUT: Generalized Planning Interfaces for Agentic Robotics](https://openreview.net/forum?id=sU18hA2zbD) | 2026 | Paper | — |
 | [Robo-MOPD: Generalizing Agentic Robotics via Multi-Teacher On-Policy Distillation](https://arxiv.org/abs/2611.30997v1) | 2026 | Paper | — |
