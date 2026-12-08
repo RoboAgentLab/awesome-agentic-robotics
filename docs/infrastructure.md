@@ -34,6 +34,7 @@ Evaluation resource: [HandsOn](https://llltttwww.github.io/HandsOn-website/) ([p
 | [Sharpa Pen RL: Autonomous construction and training of a Sharpa pen-spinning task](https://x.com/walterzhu8/status/2100212420840989112) | 2026 | Demonstration report | — |
 | [Awomo-SimDataEngine: Agentic Simulation-ReadyWorld Generation](https://arxiv.org/abs/2610.02274) | 2026 | Paper | — |
 | [ChronoAgentic: A Code-based Multi-Agent World Simulator for Physically Grounded Simulation Construction](https://arxiv.org/abs/2605.14398) | 2026 | Paper | — |
+| [Cléo: From Robot-Use To Robot-Dev Agents](https://arxiv.org/abs/2612.07934v1) | 2026 | Paper · [Project](https://cleo.blog/) | — |
 | [CoDimRecon: Agentic Reconstruction of Sim-Ready 3D Scenes with Deformable Curves, Surfaces, and Volumes](https://arxiv.org/abs/2609.36024) | 2026 | Paper | — |
 | [D-World: An Explicit World-Language-Action Model with Recursive Self-Improvement under Dual Control](https://arxiv.org/abs/2610.17114) | 2026 | Paper | — |
 | [Demo2Skill: Equipping Robot-Use Agents with Dexterous Skills through Demonstration and Simulation](https://orangerangeangenge.github.io/Demo2Skill/) | 2026 | Project · [Project](https://orangerangeangenge.github.io/Demo2Skill/) | — |
@@ -138,6 +139,7 @@ Evaluation resource: [HandsOn](https://llltttwww.github.io/HandsOn-website/) ([p
 | [ARSTAG: An Agentic Real2Sim2Real System for Task-Specific Robot Data Generation](https://arxiv.org/abs/2609.24563) | 2026 | Paper | — |
 | [Atomic-WAM: Execution-Grounded Atomic-Motion Reasoning for World Action Models](https://arxiv.org/abs/2610.20157) | 2026 | Paper · [Project](https://ssj9596.github.io/Atomic-WAM-project/) | <a href="https://github.com/ssj9596/Atomic-WAM"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [Awomo-SimDataEngine: Agentic Simulation-ReadyWorld Generation](https://arxiv.org/abs/2610.02274) | 2026 | Paper | — |
+| [Cléo: From Robot-Use To Robot-Dev Agents](https://arxiv.org/abs/2612.07934v1) | 2026 | Paper · [Project](https://cleo.blog/) | — |
 | [Robo-COP: Co-Evolving Robot Orchestrators and Policies through Deployment](https://arxiv.org/abs/2610.09228) | 2026 | Paper | — |
 | [CoachSI: Self-Improvement of Robot Policies with a Language Coach](https://arxiv.org/abs/2611.25529v1) | 2026 | Paper · [Project](https://tlxhlll.github.io/CoachSI/) | — |
 | [DemoFoundry: Toward Scalable Photorealistic Robot Data with Coding Agents and Generative Rendering](https://arxiv.org/abs/2611.34671) | 2026 | Paper · [Project](https://robbinw.github.io/DemoFoundry-Web/) | <a href="https://github.com/RobbinW/DemoFoundry"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
@@ -238,6 +240,7 @@ Evaluation resource: [HandsOn](https://llltttwww.github.io/HandsOn-website/) ([p
 | [Causal Reward Models: Causal Reward World Models: Zero-shot Reward Design for Automated Skill Generation](https://arxiv.org/abs/2606.23280) | 2026 | Paper | — |
 | [Poker / Research Replication: Chapter 2: Towards an agent-native CERN of AI robotics](https://pokeandwiggle.com/blog/agent-native-cern-of-ai-robotics) | 2026 | Technical report · [Project](https://pokeandwiggle.com/) · [Replication results](https://pokeandwiggle.com/research-replication) | — |
 | [Embody: Claude plays robotics](https://www.anthropic.com/research/claude-plays-robotics) | 2026 | Research blog | — |
+| [Cléo: From Robot-Use To Robot-Dev Agents](https://arxiv.org/abs/2612.07934v1) | 2026 | Paper · [Project](https://cleo.blog/) | — |
 | [Robo-COP: Co-Evolving Robot Orchestrators and Policies through Deployment](https://arxiv.org/abs/2610.09228) | 2026 | Paper | — |
 | [ComDex: A Compositional Framework for Dexterity Learning from Offline Human Manipulation Videos](https://openreview.net/forum?id=l0BBYNeW4A) | 2026 | Paper | — |
 | [CoRe: Combined Rewards with Vision-Language Model Feedback for Preference-Aligned Reinforcement Learning](https://proceedings.mlr.press/v306/ni26d.html) | 2026 | Paper | <a href="https://github.com/nihx9919/CoRe"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
