@@ -309,6 +309,7 @@ An improvement to a tool's internal algorithm differs from a change to its calli
 | [Efficient Robot Design: Efficient Robot Design with Multi-Objective Black-Box Optimization and Large Language Models](https://haraduka.github.io/urdf-llm-opt/) | 2026 | Project / report | — |
 | [L2D: Language to Design (L2D): Towards Self-Evolving Robots](https://openreview.net/forum?id=fi5UmvIKPo) | 2026 | Paper | — |
 | [Auto-Robotist: When Search Becomes Memory: Accelerating Robot Design Discovery with Self-Evolving Skills](https://arxiv.org/abs/2605.25832) | 2026 | Paper | <a href="https://github.com/wangyf9/Auto-Robotist"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
+| [HardwareRSI: Why Stop at Software? Recursive Self-Improvement Reaches Robot Hardware](https://arxiv.org/abs/2611.39816v1) | 2026 | Paper | — |
 | [RoboMoRe: LLM-based Robot Co-design via Joint Optimization of Morphology and Reward](https://arxiv.org/abs/2506.00276) | 2025 | Paper | — |
 | [VLMgineer: Vision Language Models as Robotic Toolsmiths](https://arxiv.org/html/2507.12644) | 2025 | Paper · [Project](https://vlmgineer.github.io/) | <a href="https://github.com/vlmgineer/vlmgineer"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [RoboMorph: Evolving Robot Morphology using Large Language Models](https://arxiv.org/abs/2407.08626) | 2024 | Paper | <a href="https://github.com/kevinxqiu/robomorph"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
