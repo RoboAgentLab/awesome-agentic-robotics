@@ -67,6 +67,7 @@ Evaluation resource: [HandsOn](https://llltttwww.github.io/HandsOn-website/) ([p
 | [RPG: Reconstruct, Practice, Go Real: Guided Self-Improvement for Embodied Agents](https://arxiv.org/abs/2610.02204) | 2026 | Paper | — |
 | [Recova: Agent-Guided Failure Recovery for Autonomous Robotic Manipulation](https://arxiv.org/abs/2610.01178) | 2026 | Paper | — |
 | [Push-Alphabet: Revisiting the “Push-T” Robot Manipulation Task with Agentic Robotics](https://arxiv.org/abs/2608.18227) | 2026 | Paper | — |
+| [RoboCommons: Open, Evolving Evaluation for Generalist Robot Policies](https://robo-commons.github.io/) | 2026 | Paper | <a href="https://github.com/robo-commons/robocommons"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [RoboLab: A High-Fidelity Simulation Benchmark for Analysis of Task Generalist Policies](https://doi.org/10.15607/rss.2026.xxii.096) | 2026 | Paper | — |
 | [RoboPlayground: Democratizing Robotic Evaluation through Structured Physical Domains](https://arxiv.org/abs/2604.05226) | 2026 | Paper | — |
 | [RoboSimStudio: An Interactive Toolkit for Human and Agent Rapid Real2Sim of Robot Manipulation Tasks](https://arxiv.org/abs/2610.18835) | 2026 | Paper | <a href="https://github.com/robosimstudio/robosimstudio"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
@@ -352,6 +353,7 @@ Evaluation resource: [HandsOn](https://llltttwww.github.io/HandsOn-website/) ([p
 | [Mind2Act World: A Diagnostic Benchmark for Embodied Mind, Physical Action, and Mind-Action Composition in Robotic Manipulation](https://arxiv.org/abs/2611.26444) | 2026 | Paper · [Project](https://mind2act-world.com/) | <a href="https://github.com/Mind2Act/Mind2Act_World"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [Nautilus: From One Prompt to Plug-and-Play Robot Learning](https://arxiv.org/abs/2605.11665) | 2026 | Paper | — |
 | [PRISM: Planning and Reasoning with Intent in Simulated Embodied Environments](https://arxiv.org/abs/2605.11534) | 2026 | Paper | — |
+| [RoboCommons: Open, Evolving Evaluation for Generalist Robot Policies](https://robo-commons.github.io/) | 2026 | Paper | <a href="https://github.com/robo-commons/robocommons"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [RoboLineage: Agent-Native Data Lifecycle Governance Across Robot Policy Iterations](https://arxiv.org/abs/2606.22142) | 2026 | Paper | <a href="https://github.com/robolineage/robolineage"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [robot-autoresearch](https://github.com/AlmondGod/robotics-autoresearch) | 2026 | Repository | <a href="https://github.com/AlmondGod/robotics-autoresearch"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [RoboUniverse-10K: Toward the Scaling Era of Agentic Robotics via Real-to-Sim Environments](https://arxiv.org/abs/2611.31002) | 2026 | Paper · [Project](https://lab.einsia.ai/robo-universe/) | <a href="https://github.com/Einsia/RoboUniverse-10K"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
