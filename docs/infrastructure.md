@@ -67,6 +67,7 @@ Evaluation resource: [HandsOn](https://llltttwww.github.io/HandsOn-website/) ([p
 | [RPG: Reconstruct, Practice, Go Real: Guided Self-Improvement for Embodied Agents](https://arxiv.org/abs/2610.02204) | 2026 | Paper | — |
 | [Recova: Agent-Guided Failure Recovery for Autonomous Robotic Manipulation](https://arxiv.org/abs/2610.01178) | 2026 | Paper | — |
 | [Push-Alphabet: Revisiting the “Push-T” Robot Manipulation Task with Agentic Robotics](https://arxiv.org/abs/2608.18227) | 2026 | Paper | — |
+| [RoboCodeVerse: Scaling Sim-Verified Articulated Assets as Code for Robot Manipulation](https://arxiv.org/abs/2612.10470) | 2026 | Paper · [Project](https://adonis-galaxy.github.io/RoboCodeVerse/) | — |
 | [RoboCommons: Open, Evolving Evaluation for Generalist Robot Policies](https://robo-commons.github.io/) | 2026 | Paper | <a href="https://github.com/robo-commons/robocommons"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [RoboLab: A High-Fidelity Simulation Benchmark for Analysis of Task Generalist Policies](https://doi.org/10.15607/rss.2026.xxii.096) | 2026 | Paper | — |
 | [RoboPlayground: Democratizing Robotic Evaluation through Structured Physical Domains](https://arxiv.org/abs/2604.05226) | 2026 | Paper | — |
