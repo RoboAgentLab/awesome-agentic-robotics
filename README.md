@@ -62,6 +62,11 @@ Each entry links to a primary paper, report, project, or repository. Source type
 - **[Robotics R&D interactions](https://huggingface.co/datasets/RoboAgentLab/pi-embodied-rd-interactions)** — Coding-agent traces from robotics development and testing.
 - **Paper** — Public manuscript and citation information will be linked here when released.
 
+## Related reading
+
+- **[Awesome RUA](https://github.com/hushuguo/Awesome-RUA)** — A reading guide to robot-use agents, with pointers to papers, a hands-on workbench, and benchmark protocols.
+- **[Hebbian Robot-Use Agents](https://github.com/Hebbian-Robotics/rua)** — An SDK and execution/runtime reference for connecting agents to robot interfaces.
+
 ## Contributing and reuse
 
 Corrections and additions are welcome. Please provide a primary source, the relevant robot-domain agent decision, and the proposed classification. See [CONTRIBUTING.md](CONTRIBUTING.md).

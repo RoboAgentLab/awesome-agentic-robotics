@@ -66,6 +66,7 @@ Evaluation resource: [HandsOn](https://llltttwww.github.io/HandsOn-website/) ([p
 | [Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation](https://arxiv.org/abs/2611.31098) | 2026 | Paper · [Project](https://real2worlds2real.github.io/) | — |
 | [RPG: Reconstruct, Practice, Go Real: Guided Self-Improvement for Embodied Agents](https://arxiv.org/abs/2610.02204) | 2026 | Paper | — |
 | [Recova: Agent-Guided Failure Recovery for Autonomous Robotic Manipulation](https://arxiv.org/abs/2610.01178) | 2026 | Paper | — |
+| [StageCraft: Rehearse Before You Act: Closed-Loop Scene Reconstruction for Robotic Manipulation](https://arxiv.org/abs/2612.04330) | 2026 | Paper | <a href="https://github.com/yy-yi/StageCraft"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [Push-Alphabet: Revisiting the “Push-T” Robot Manipulation Task with Agentic Robotics](https://arxiv.org/abs/2608.18227) | 2026 | Paper | — |
 | [RoboCodeVerse: Scaling Sim-Verified Articulated Assets as Code for Robot Manipulation](https://arxiv.org/abs/2612.10470) | 2026 | Paper · [Project](https://adonis-galaxy.github.io/RoboCodeVerse/) | — |
 | [RoboCommons: Open, Evolving Evaluation for Generalist Robot Policies](https://robo-commons.github.io/) | 2026 | Paper | <a href="https://github.com/robo-commons/robocommons"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
@@ -338,6 +339,7 @@ Evaluation resource: [HandsOn](https://llltttwww.github.io/HandsOn-website/) ([p
 | [Poker / Research Replication: Chapter 2: Towards an agent-native CERN of AI robotics](https://pokeandwiggle.com/blog/agent-native-cern-of-ai-robotics) | 2026 | Technical report · [Project](https://pokeandwiggle.com/) · [Replication results](https://pokeandwiggle.com/research-replication) | — |
 | [Robo-COP: Co-Evolving Robot Orchestrators and Policies through Deployment](https://arxiv.org/abs/2610.09228) | 2026 | Paper | — |
 | [CoDimRecon: Agentic Reconstruction of Sim-Ready 3D Scenes with Deformable Curves, Surfaces, and Volumes](https://arxiv.org/abs/2609.36024) | 2026 | Paper | — |
+| [e2RUA: Evaluating and Evolving Vision-Language Robot-Use Agents](https://arxiv.org/abs/2612.10501) | 2026 | Paper · [Project](https://bbbbhua1.github.io/e2RUA-page/) | <a href="https://github.com/roboquiz/roboquiz"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [Embodied-BenchForge: A Closed-Loop Agentic Workflow for Embodied Benchmark Construction](https://arxiv.org/abs/2609.13082) | 2026 | Paper | — |
 | [EmbodiedClaw: Conversational Workflow Execution for Embodied AI Development](https://arxiv.org/abs/2604.13800) | 2026 | Paper | — |
 | [EmbodiedExploreGym: Completing Embodied Tasks through Exploration, Interaction, and Memory](https://arxiv.org/abs/2611.36464) | 2026 | Paper | <a href="https://github.com/NJU-LINK/EmbodiedExploreGym"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
