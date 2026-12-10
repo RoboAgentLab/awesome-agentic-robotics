@@ -93,6 +93,7 @@ GALATEA is included for deployment-time video motion planning through a fixed le
 | [NovaPlan: Zero-Shot Long-Horizon Manipulation via Closed-Loop Video Language Planning](https://arxiv.org/abs/2602.20119) | 2026 | Paper | <a href="https://github.com/jiahui-fu/NovaPlan"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [One-Step Planner: Unified Observation and Decision-Making with Vision-Language Models](https://icra2026-rigorous-perception.github.io/pdf/yoo2026.pdf) | 2026 | Paper | — |
 | [OnFly: Onboard Zero-Shot Aerial Vision-Language Navigation toward Safety and Efficiency](https://arxiv.org/abs/2603.10682v1) | 2026 | Paper | — |
+| [Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use](https://arxiv.org/abs/2612.15470) | 2026 | Paper · [Project](https://manifoldai-research.github.io/phycoder/) | — |
 | [PhysEvo: Astra Can Act, Let It](https://arxiv.org/abs/2610.08995) | 2026 | Paper | — |
 | [ProAgent-Physical: Proactive Physical AI through Continuous Observation and Timely Intervention](https://arxiv.org/abs/2610.16967) | 2026 | Paper | — |
 | [ReTrace: Cross-Stage Failure Attribution for Self-Improving Robotic Manipulation](https://arxiv.org/abs/2610.15814) | 2026 | Paper | — |
