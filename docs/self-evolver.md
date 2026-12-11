@@ -86,6 +86,7 @@ An improvement to a tool's internal algorithm differs from a change to its calli
 | [PhysEvo: Astra Can Act, Let It](https://arxiv.org/abs/2610.08995) | 2026 | Paper | — |
 | [Black AI Physical RSI: Physical RSI: Self-Improving Robot Control Programs via Tree Search](https://www.blackai.co.jp/blog/physical-rsi-agent-as-a-policy) | 2026 | Technical report · [Cross-robot and cross-task transfer](https://www.blackai.co.jp/blog/physical-rsi-new-robot-new-tasks) | — |
 | [PhysicalRSI: PhysicalRSI 1.0: Recursive Self-Harness for Scaling Embodied Skills](https://mmlab.hk/research/PhysicalRSI) | 2026 | Project / report | <a href="https://github.com/PhysicalRSI/PhysicalRSI"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
+| [Pixel Code Policy: Discovering Simple Visuomotor Programs from Demonstrations](https://arxiv.org/abs/2611.40331) | 2026 | Paper · [Project](https://jianghanxiao.github.io/pixel-code-policy/) | <a href="https://github.com/Jianghanxiao/PixelCodePolicy"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [RATs: Playful Agentic Robot Learning](https://arxiv.org/abs/2606.19419) | 2026 | Paper | <a href="https://github.com/Playful-RATs/rats"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [Adversarial Co-Adaptive Self-Play: Program-Level Adversarial Co-Adaptive Self-Play for Robotic Security](https://openreview.net/forum?id=LkW6BOlHMY) | 2026 | Paper | — |
 | [PyRUA-REAL: Robot Exploration and Adaptive Learning through RSI in the Real World](https://arxiv.org/abs/2611.06768) | 2026 | Paper · [Project](https://dagroup-pku.github.io/PyRUA-Lean/real/) | — |
@@ -176,6 +177,7 @@ An improvement to a tool's internal algorithm differs from a change to its calli
 | [InstAgent: A Recursively Self-Improving Agent Operating System for Heterogeneous Robot Collaboration](https://arxiv.org/abs/2610.23098) | 2026 | Paper | — |
 | [KnowBody: Know Your Body: A Harness for Direct and Self-Improving Robot Control with VLMs](https://arxiv.org/abs/2609.28530) | 2026 | Paper | — |
 | [LEXP: Learning from Physical Experience: Context-Space Adaptation for Robotic Manipulation](https://arxiv.org/abs/2610.41320) | 2026 | Paper · [Project](https://hatty-z.github.io/LearnFromExperience/) | — |
+| [LIFE: Learning to Live: A Step Toward Lifelong Embodied Intelligence](https://arxiv.org/abs/2611.00180) | 2026 | Paper · [Project](https://agibotgeneral.github.io/life-site/) | <a href="https://github.com/AgibotTech/LIFE"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [M2HRI: An LLM-Driven Multimodal Multi-Agent Framework for Personalized Human-Robot Interaction](https://arxiv.org/abs/2604.11975) | 2026 | Paper | — |
 | [ME-Brain: ME-Brain-1.0: Memory, Cognition and Action for Evolving Embodied Intelligence](https://arxiv.org/abs/2609.24271) | 2026 | Paper | — |
 | [MEMORA: Embodied Action Memory from Egocentric Videos for Reasoning and Planning](https://arxiv.org/abs/2607.14252) | 2026 | Paper | <a href="https://github.com/yuzihaowashu/MEMORA"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
@@ -209,6 +211,7 @@ An improvement to a tool's internal algorithm differs from a change to its calli
 | [SpaceMind: A Modular and Self-Evolving Embodied Vision-Language Agent Framework for Autonomous On-orbit Servicing](https://arxiv.org/abs/2604.14399) | 2026 | Paper | <a href="https://github.com/wuaodi/SpaceMind"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [Spotter: Let the Embodied Model Lead, and the VLM Reflect for It](https://arxiv.org/abs/2609.36808) | 2026 | Paper | <a href="https://github.com/zqc3117/Spotter"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [STARS: extending interactive task learning with large language models](https://www.frontiersin.org/journals/computer-science/articles/10.3389/fcomp.2026.1848830/full) | 2026 | Project / report | — |
+| [STRING: A Schema-Thinking Robot Agent That Learns from Embodied Experience in a Multiphysics World](https://arxiv.org/abs/2611.39251) | 2026 | Paper | — |
 | [TAMPAgent: Agentic Belief-Space Planning for Mobile Manipulation](https://arxiv.org/abs/2611.03584) | 2026 | Paper · [Project](https://umishra.me/TAMPAgent/) | — |
 | [Teach-and-Grow: Teach and Grow: An Agent-Centered Architecture for General Robot Learning](https://arxiv.org/abs/2608.17209) | 2026 | Paper | <a href="https://github.com/IRMVLab/TGL"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [VASO: Formally Verifiable Self-Evolving Skills for Physical AI Agents](https://arxiv.org/abs/2606.05395) | 2026 | Paper | — |
