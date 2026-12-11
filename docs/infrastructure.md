@@ -145,6 +145,7 @@ Evaluation resource: [HandsOn](https://llltttwww.github.io/HandsOn-website/) ([p
 | [Cléo: From Robot-Use To Robot-Dev Agents](https://arxiv.org/abs/2612.07934v1) | 2026 | Paper · [Project](https://cleo.blog/) | — |
 | [Robo-COP: Co-Evolving Robot Orchestrators and Policies through Deployment](https://arxiv.org/abs/2610.09228) | 2026 | Paper | — |
 | [CoachSI: Self-Improvement of Robot Policies with a Language Coach](https://arxiv.org/abs/2611.25529v1) | 2026 | Paper · [Project](https://tlxhlll.github.io/CoachSI/) | — |
+| [DaP: Dataset as Policy: Generalizing Dexterity through Agentic Composition](https://arxiv.org/abs/2612.14378) | 2026 | Paper · [Project](https://jingliangli.com/DaP/) | — |
 | [DemoFoundry: Toward Scalable Photorealistic Robot Data with Coding Agents and Generative Rendering](https://arxiv.org/abs/2611.34671) | 2026 | Paper · [Project](https://robbinw.github.io/DemoFoundry-Web/) | <a href="https://github.com/RobbinW/DemoFoundry"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [DexAgent: An Agentic Human2Sim2Robot Framework for Dexterous Manipulation with Self-Evolving Tool Library](https://arxiv.org/abs/2609.35318) | 2026 | Paper | <a href="https://github.com/dexagent1/DexAgent"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [EmbodiedClaw: Conversational Workflow Execution for Embodied AI Development](https://arxiv.org/abs/2604.13800) | 2026 | Paper | — |
