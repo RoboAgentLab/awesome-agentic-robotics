@@ -214,6 +214,7 @@ An improvement to a tool's internal algorithm differs from a change to its calli
 | [STRING: A Schema-Thinking Robot Agent That Learns from Embodied Experience in a Multiphysics World](https://arxiv.org/abs/2611.39251) | 2026 | Paper | — |
 | [TAMPAgent: Agentic Belief-Space Planning for Mobile Manipulation](https://arxiv.org/abs/2611.03584) | 2026 | Paper · [Project](https://umishra.me/TAMPAgent/) | — |
 | [Teach-and-Grow: Teach and Grow: An Agent-Centered Architecture for General Robot Learning](https://arxiv.org/abs/2608.17209) | 2026 | Paper | <a href="https://github.com/IRMVLab/TGL"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
+| [Unitree RobotSkills](https://github.com/unitreerobotics/unitree_robotskills) | 2026 | Software | <a href="https://github.com/unitreerobotics/unitree_robotskills"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [VASO: Formally Verifiable Self-Evolving Skills for Physical AI Agents](https://arxiv.org/abs/2606.05395) | 2026 | Paper | — |
 | [WB-RSI: Recursive Self-Improvement for Humanoid Whole-Body Manipulation through World-Model Planning and Active Perception](https://arxiv.org/abs/2611.41697v1) | 2026 | Paper · [Project](https://ytydt-reuz.github.io/WB-RSI-Website/) | — |
 | [HoloMind: When Robots Do the Chores: A Benchmark and Agent for Long-Horizon Household Task Execution](https://arxiv.org/abs/2605.14504) | 2026 | Paper | — |
