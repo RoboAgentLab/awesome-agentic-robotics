@@ -381,6 +381,7 @@ GALATEA is included for deployment-time video motion planning through a fixed le
 | [JEV Smart Robot Control](https://github.com/mahajanparth/JEV_SMARTROBOTCONTROL) | 2026 | Repository | <a href="https://github.com/mahajanparth/JEV_SMARTROBOTCONTROL"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [KnowBody: Know Your Body: A Harness for Direct and Self-Improving Robot Control with VLMs](https://arxiv.org/abs/2609.28530) | 2026 | Paper | — |
 | [KPI: A Promptable Kernel for Physical Interaction on Humanoids](https://arxiv.org/abs/2609.36151) | 2026 | Paper | — |
+| [Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces](https://lento-1.github.io/) | 2026 | Project / report | <a href="https://github.com/RLinf/RPent"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [M2HRI: An LLM-Driven Multimodal Multi-Agent Framework for Personalized Human-Robot Interaction](https://arxiv.org/abs/2604.11975) | 2026 | Paper | — |
 | [URAI: Make Code as Policy Great Again: Frontier Agents Write, Call, and Evolve Robot Tools](https://arxiv.org/abs/2609.39018) | 2026 | Paper | — |
 | [MEMORA: Embodied Action Memory from Egocentric Videos for Reasoning and Planning](https://arxiv.org/abs/2607.14252) | 2026 | Paper | <a href="https://github.com/yuzihaowashu/MEMORA"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
@@ -640,6 +641,7 @@ GALATEA is included for deployment-time video motion planning through a fixed le
 | [Kinex: One Self-Improving Agent for Every Robot](https://arxiv.org/abs/2612.12448) | 2026 | Paper · [Project](https://kinex-agent.org/) | <a href="https://github.com/stacx-lab/kinex"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [PSP-Agent: LADDER: A Long-Horizon Robot Manipulation Benchmark](https://arxiv.org/abs/2610.18053) | 2026 | Paper · [Project](https://ladderrobotics.ai/) | <a href="https://github.com/insait-institute/ladder"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [LEAP: Lean as Policy for Verifiable Robot Control](https://arxiv.org/abs/2611.36564) | 2026 | Paper · [Project](https://lean-as-policy.github.io/) · [Official repository (code pending)](https://github.com/WeichenFan/LEAP) | — |
+| [Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces](https://lento-1.github.io/) | 2026 | Project / report | <a href="https://github.com/RLinf/RPent"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [ManipISA: Lower Cost, Better Actions: ManipISA for Open-Weight Robot Agents](https://arxiv.org/abs/2612.05002) | 2026 | Paper | <a href="https://github.com/Harbara-Ai/ManipISA"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [URAI: Make Code as Policy Great Again: Frontier Agents Write, Call, and Evolve Robot Tools](https://arxiv.org/abs/2609.39018) | 2026 | Paper | — |
 | [META-Robot: Self-Cognition and Capability Scaling in Agentic Robots](https://arxiv.org/abs/2610.41868) | 2026 | Paper | — |
