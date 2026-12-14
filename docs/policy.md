@@ -465,6 +465,7 @@ GALATEA is included for deployment-time video motion planning through a fixed le
 | [ATLAS: Agentic Harness for Whole-Body Intelligence from Human Video](https://atlas-humanoid.github.io/blog/) | 2026 | Project report · [Project](https://atlas-humanoid.github.io/) | — |
 | [REAL: Exploratory, Communicative, and Deployable: Vision-Driven Embodied Agents for Open-World Mobile Manipulation](https://doi.org/10.1007/978-3-032-37422-6_36) | 2026 | Paper | <a href="https://github.com/InternRobotics/REAL"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [FARE: Fast-Slow Agentic Robotic Exploration](https://arxiv.org/html/2601.14681v1) | 2026 | Paper | — |
+| [HITCH: Teaching a Vision-Language Model to Operate a Humanoid through a Whole-Body Harness](https://arxiv.org/abs/2611.08039) | 2026 | Paper · [Project](https://hitch.axell.top/) · [Model weights](https://huggingface.co/Axellwppr/HITCH) | <a href="https://github.com/Axellwppr/Hitch"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [KINO: A Keyframe Interface for VLM Planning and Whole-Body Control in Humanoid Loco-Manipulation](https://arxiv.org/abs/2609.18869) | 2026 | Paper | — |
 | [KPI: A Promptable Kernel for Physical Interaction on Humanoids](https://arxiv.org/abs/2609.36151) | 2026 | Paper | — |
 | [ME-Brain: ME-Brain-1.0: Memory, Cognition and Action for Evolving Embodied Intelligence](https://arxiv.org/abs/2609.24271) | 2026 | Paper | — |
