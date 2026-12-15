@@ -41,6 +41,7 @@ An improvement to a tool's internal algorithm differs from a change to its calli
 | [ACE-CaP-0: Real-World Code-as-Policies in the Era of Experience](https://arxiv.org/abs/2611.16872) | 2026 | Paper · [Project](https://acerobotics2025.github.io/ACE-CaP/) | — |
 | [AOR: Act-Observe-Rewrite: Multimodal Coding Agents as In-Context Policy Learners for Robot Manipulation](https://arxiv.org/abs/2603.04466) | 2026 | Paper | — |
 | [AdaRSI: On-Demand Recursive Self-Improvement for Embodied Agents](https://arxiv.org/abs/2610.20474) | 2026 | Paper | — |
+| [AGenCode: Agents Synthesize Generalizable Low-Level Code Policies for Dexterous Manipulation and Humanoid Control](https://arxiv.org/abs/2612.20951) | 2026 | Paper | — |
 | [Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates](https://xinyuezhu.com/agentic-data-curation/paper.pdf) | 2026 | Paper · [Project](https://xinyuezhu.com/agentic-data-curation/) · [Demonstrations](https://huggingface.co/datasets/xinyue-zhu/agentic-data-curation-demos) · [Policy checkpoints](https://huggingface.co/xinyue-zhu/agentic-data-curation) | <a href="https://github.com/XinyueZhuXY/agentic-data-curation"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [Agentic RSR: Real-to-Sim-to-Real through Scene Reconstruction and Execution-Grounded Robot Policies](https://arxiv.org/abs/2610.10479) | 2026 | Paper | — |
 | [ASENA: Self-evolving Agents for Embodied Navigation](https://arxiv.org/abs/2609.39207) | 2026 | Paper | — |
@@ -55,6 +56,7 @@ An improvement to a tool's internal algorithm differs from a change to its calli
 | [Contact Code: A Typed Program Interface for Measurable and Repairable Contact-Rich Manipulation](https://openreview.net/forum?id=78L8T5nsLM) | 2026 | Paper | — |
 | [DaP: Dataset as Policy: Generalizing Dexterity through Agentic Composition](https://arxiv.org/abs/2612.14378) | 2026 | Paper · [Project](https://jingliangli.com/DaP/) | — |
 | [Demo2Skill: Equipping Robot-Use Agents with Dexterous Skills through Demonstration and Simulation](https://orangerangeangenge.github.io/Demo2Skill/) | 2026 | Project · [Project](https://orangerangeangenge.github.io/Demo2Skill/) | — |
+| [DemoEvo: Agentic Evolution beyond a Single Human Demonstration toward Deployable Robot Skills](https://arxiv.org/abs/2612.19550) | 2026 | Paper | — |
 | [Geometric Abstraction: Do Agentic Policies Need to Look at Every Step? Geometric Abstraction for Reasoning and Action](https://openreview.net/forum?id=CQFstcjx1Z) | 2026 | Paper | <a href="https://github.com/Spectraorder/geometric-abstraction"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [ELEVATE: Agentic Controller Acquisition from Task Failure for Quadrupedal Manipulation](https://arxiv.org/abs/2610.38388) | 2026 | Paper | — |
 | [Embodied Olympics: Benchmarking Agentic Robots in Real-Time Competition](https://embodied-olympics.embodied-first-exam.ai/paper/) | 2026 | Paper · [Project](https://embodied-olympics.embodied-first-exam.ai/) | <a href="https://github.com/mll-lab-nu/embodied-olympics"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
@@ -91,6 +93,7 @@ An improvement to a tool's internal algorithm differs from a change to its calli
 | [PhysicalRSI: PhysicalRSI 1.0: Recursive Self-Harness for Scaling Embodied Skills](https://mmlab.hk/research/PhysicalRSI) | 2026 | Project / report | <a href="https://github.com/PhysicalRSI/PhysicalRSI"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [Pixel Code Policy: Discovering Simple Visuomotor Programs from Demonstrations](https://arxiv.org/abs/2611.40331) | 2026 | Paper · [Project](https://jianghanxiao.github.io/pixel-code-policy/) | <a href="https://github.com/Jianghanxiao/PixelCodePolicy"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [RATs: Playful Agentic Robot Learning](https://arxiv.org/abs/2606.19419) | 2026 | Paper | <a href="https://github.com/Playful-RATs/rats"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
+| [RePract: Practice to Recover, Learn to Practice: Recursive Self-Improvement of Assembly Recovery through Real-to-Sim Practice](https://arxiv.org/abs/2612.18043) | 2026 | Paper · [Project](https://repract.github.io/) | — |
 | [Adversarial Co-Adaptive Self-Play: Program-Level Adversarial Co-Adaptive Self-Play for Robotic Security](https://openreview.net/forum?id=LkW6BOlHMY) | 2026 | Paper | — |
 | [PyRUA-REAL: Robot Exploration and Adaptive Learning through RSI in the Real World](https://arxiv.org/abs/2611.06768) | 2026 | Paper · [Project](https://dagroup-pku.github.io/PyRUA-Lean/real/) | — |
 | [RAPID: Robot Agentic Programming from Demonstrations](https://arxiv.org/abs/2609.30249) | 2026 | Paper | — |
@@ -98,6 +101,7 @@ An improvement to a tool's internal algorithm differs from a change to its calli
 | [RPG: Reconstruct, Practice, Go Real: Guided Self-Improvement for Embodied Agents](https://arxiv.org/abs/2610.02204) | 2026 | Paper | — |
 | [Recova: Agent-Guided Failure Recovery for Autonomous Robotic Manipulation](https://arxiv.org/abs/2610.01178) | 2026 | Paper | — |
 | [GO-3 Nano Preview: Recursive Self-Improvement for Robotic Manipulation in RoboDojo](https://github.com/StevenWang30/XPolicyLab/blob/e4178ee754413cd792d3a37e0411ea45c58761c3/policy/GO_3_Nano_preview/go3_agent_preview/docs/Appendix_Recursive_Self-Improvement_for_Robotic_Manipulation_in_RoboDojo.pdf) | 2026 | Technical report | <a href="https://github.com/StevenWang30/XPolicyLab/tree/e4178ee754413cd792d3a37e0411ea45c58761c3/policy/GO_3_Nano_preview/go3_agent_preview"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
+| [ReSkill: Selective Self-Improvement for Robot Manipulation](https://arxiv.org/abs/2611.10510) | 2026 | Paper · [Project](https://zainzh.github.io/ReSkill/) | — |
 | [Push-Alphabet: Revisiting the “Push-T” Robot Manipulation Task with Agentic Robotics](https://arxiv.org/abs/2608.18227) | 2026 | Paper | — |
 | [RHO: Your Coding Agent is Secretly a Roboticist](https://arxiv.org/abs/2606.16458) | 2026 | Paper | <a href="https://github.com/KE7/HELIX"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [RoboUse: Robo Use: agent as a policy for embodied agents](https://robouse.ai/) | 2026 | Software | <a href="https://github.com/benchflow-ai/robouse"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
@@ -108,6 +112,7 @@ An improvement to a tool's internal algorithm differs from a change to its calli
 | [RoboSkills: A minimal set of agent workflows and tools for robotics](https://github.com/openrobokit/roboskills) | 2026 | Repository · [Project](https://openrobokit.com/roboskills/) | <a href="https://github.com/openrobokit/roboskills"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents](https://arxiv.org/abs/2612.13193) | 2026 | Paper · [Project](https://robota-ai.github.io/robota-rsi/) | — |
 | [RobotAgentBench: Towards Open-world Robot Autonomy](https://arxiv.org/abs/2610.34649) | 2026 | Paper · [Project](https://aetherlabsai.github.io/RobotAgentBench/) | <a href="https://github.com/AetherLabsAI/RobotAgentBench"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
+| [WorldScape-R²SI: R²SI: Recursive Robot Self-Improvement for Generalizable Embodied Agents](https://arxiv.org/abs/2612.11024) | 2026 | Paper · [Project](https://r2si.worldscape.io/) | <a href="https://github.com/manifoldai-research/R2SI"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [HiPhys-RSI: Scaling by Structure: What Forms Can Scaling Take in Embodied AI?](https://behavior1k-champion.com/assets/HiPhys-RSI_tech_report.pdf) | 2026 | Technical report · [Project](https://behavior1k-champion.com/) | — |
 | [RAX: Scaling Online Exploration for Robot Agents](https://arxiv.org/abs/2610.22496) | 2026 | Paper | <a href="https://github.com/robot-agent-exploration/rax/tree/real/franka"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [Scene2Demo: Self-Evolving Embodied Data Generation via Object-Action Graph](https://arxiv.org/abs/2602.12065) | 2026 | Paper | — |
@@ -125,7 +130,6 @@ An improvement to a tool's internal algorithm differs from a change to its calli
 | [WetRobo: A Reproducible Robot Kit for Coding Agents in Biological Laboratories](https://arxiv.org/abs/2609.18435) | 2026 | Paper | <a href="https://github.com/tsudalab/WetRobo"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [123-round study: What Stops Recursive Self-Improvement in Robotics? Lessons from 123 Rounds of Agentic Skill Discovery](https://arxiv.org/abs/2609.31760) | 2026 | Paper | — |
 | [PhysRSI-eval: Where is Physical RSI capability from? An Observational Scaling Law of LLM-as-policy](https://arxiv.org/abs/2610.26848) | 2026 | Paper | <a href="https://github.com/PhysRSI-Eval/PhysRSI-Eval-code"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
-| [WorldScape-R²SI: WorldScape R²SI](https://r2si.worldscape.io/) | 2026 | Project | <a href="https://github.com/manifoldai-research/R2SI"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [Zetta: Zetta ζ: An Efficient Closed-Loop Embodied Harness for Self-Evolving Physical Intelligence](https://arxiv.org/abs/2608.16590) | 2026 | Paper | <a href="https://github.com/air-embodied-brain/Zetta-Embodiment"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [AutoMisty: A Multi-Agent LLM Framework for Automated Code Generation in the Misty Social Robot](https://arxiv.org/abs/2503.06791) | 2025 | Paper | <a href="https://github.com/WangXiaoShawn/AutoMisty"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [LLM-Exoskeleton: LLM-Enabled Incremental Learning Framework for Hand Exoskeleton Control](https://doi.org/10.1109/TASE.2024.3382679) | 2025 | Paper | — |
@@ -208,6 +212,7 @@ An improvement to a tool's internal algorithm differs from a change to its calli
 | [RAX: Scaling Online Exploration for Robot Agents](https://arxiv.org/abs/2610.22496) | 2026 | Paper | <a href="https://github.com/robot-agent-exploration/rax/tree/real/franka"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [SEAR: Self-Evolving Agentic Robotics](https://arxiv.org/abs/2610.18792) | 2026 | Paper | [Code pending release](https://github.com/Self-Evolving-Agentic-Robotics/SEAR) |
 | [SHAPER: Self-Evolving Embodied Agents via Skill-Harness Evolution](https://arxiv.org/abs/2608.11350) | 2026 | Paper | — |
+| [Self-Shot: Self-Shot In-Context Learning for Robot-Use Agents](https://arxiv.org/abs/2612.20074) | 2026 | Paper · [Project](https://ai-nuts.github.io/self-shot/) | — |
 | [SimEX: Simulation-Integrated Robotics AutoResearch](https://arxiv.org/abs/2609.38982) | 2026 | Paper | — |
 | [SimWorld Studio: Automatic Environment Generation with Evolving Coding Agent for Embodied Agent Learning](https://arxiv.org/abs/2605.09423) | 2026 | Paper | — |
 | [SkillClaw: Collectively Self-Improving Robot Agents](https://github.com/lilyzhng/SkillClaw) | 2026 | Repository | <a href="https://github.com/lilyzhng/SkillClaw"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
@@ -237,6 +242,7 @@ An improvement to a tool's internal algorithm differs from a change to its calli
 | [Incremental Humanoid Learning: Incremental learning of humanoid robot behavior from natural interaction and large language models](https://doi.org/10.3389/frobt.2024.1455375) | 2024 | Paper | — |
 | [InterPreT: Interactive Predicate Learning from Language Feedback for Generalizable Task Planning](https://arxiv.org/abs/2405.19758) | 2024 | Paper | <a href="https://github.com/hmz-15/interactive-predicate-learning"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [DROC: Distilling and Retrieving Generalizable Knowledge for Robot Manipulation via Language Corrections](https://arxiv.org/abs/2311.10678) | 2023 | Paper | <a href="https://github.com/Stanford-ILIAD/droc"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
+| [HELPER: Open-Ended Instructable Embodied Agents with Memory-Augmented Large Language Models](https://arxiv.org/abs/2310.15127) | 2023 | Paper · [Project](https://helper-agent-llm.github.io/) | <a href="https://github.com/Gabesarch/HELPER"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 
 <a id="self-evolver-rewards"></a>
 
@@ -323,6 +329,7 @@ An improvement to a tool's internal algorithm differs from a change to its calli
 | [Debate2Create: Robot Co-design via Multi-Agent LLM Debate](https://proceedings.mlr.press/v306/qiu26c.html) | 2026 | Paper | — |
 | [Efficient Robot Design: Efficient Robot Design with Multi-Objective Black-Box Optimization and Large Language Models](https://haraduka.github.io/urdf-llm-opt/) | 2026 | Project / report | — |
 | [L2D: Language to Design (L2D): Towards Self-Evolving Robots](https://openreview.net/forum?id=fi5UmvIKPo) | 2026 | Paper | — |
+| [RoboBuilder: Agentic Robot Co-Design with Real-world Video Feedback in the Loop](https://arxiv.org/abs/2611.23855) | 2026 | Paper · [Project](https://ghadinehme.com/robobuilder.github.io/) | — |
 | [Auto-Robotist: When Search Becomes Memory: Accelerating Robot Design Discovery with Self-Evolving Skills](https://arxiv.org/abs/2605.25832) | 2026 | Paper | <a href="https://github.com/wangyf9/Auto-Robotist"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [HardwareRSI: Why Stop at Software? Recursive Self-Improvement Reaches Robot Hardware](https://arxiv.org/abs/2611.39816v1) | 2026 | Paper | — |
 | [RoboMoRe: LLM-based Robot Co-design via Joint Optimization of Morphology and Reward](https://arxiv.org/abs/2506.00276) | 2025 | Paper | — |
