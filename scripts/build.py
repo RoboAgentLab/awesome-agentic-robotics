@@ -136,6 +136,8 @@ def render():
                 text += f'- [{escape(p["short_name"])}]({p["url"]})'
                 if p.get("code_url"):
                     text += f' · [Code]({p["code_url"]})'
+                for companion in p.get("companion_links", []):
+                    text += f' · [{escape(companion["label"])}]({companion["url"]})'
                 if p.get("scope_note"):
                     text += f' — {p["scope_note"]}'
                 text += "\n"
