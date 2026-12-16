@@ -419,6 +419,7 @@ GALATEA is included for deployment-time video motion planning through a fixed le
 | [STeP: Signal Temporal Logic for Precise Specifications for Action Generation with Vision Language Models](https://arxiv.org/html/2607.18580) | 2026 | Paper | — |
 | [MetaNav: Stop Wandering: Efficient Vision-Language Navigation via Metacognitive Reasoning](https://arxiv.org/html/2604.02318v1) | 2026 | Paper | — |
 | [WORLDS: Structured World-State Reasoning for Agentic Robotic Search](https://arxiv.org/abs/2609.23841v1) | 2026 | Paper | — |
+| [SuperServo: How Can Precise Control Empower Foundation Models for Robotics?](https://jiajindou.com/precise-control/SuperServo.pdf) | 2026 | Technical Report · [Project](https://jiajindou.com/precise-control/) | — |
 | [SysNav: Multi-Level Systematic Cooperation Enables Real-World, Cross-Embodiment Object Navigation](https://doi.org/10.1109/lra.2026.3713730) | 2026 | Paper | <a href="https://github.com/zwandering/SysNav"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [ToaSt: Touch as a State for Agentic Robot Manipulation](https://arxiv.org/abs/2612.10533) | 2026 | Paper | — |
 | [Uni-Skill: Building Self-Evolving Skill Repository for Generalizable Robotic Manipulation](https://arxiv.org/abs/2603.02623) | 2026 | Paper | — |
