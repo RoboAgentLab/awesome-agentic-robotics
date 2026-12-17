@@ -527,6 +527,7 @@ GALATEA is included for deployment-time video motion planning through a fixed le
 | [ABot-Claw: A Foundation for Persistent, Cooperative, and Self-Evolving Robotic Agents](https://arxiv.org/html/2604.10096) | 2026 | Paper | <a href="https://github.com/amap-cvlab/ABot-Claw"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [ACE: Agentic Control for Embodied Manipulation via Zero-shot Workflow Reasoning](https://arxiv.org/abs/2607.04162v1) | 2026 | Paper | — |
 | [CLUE: Actively Resolving Contextual Uncertainty for Underspecified Tasks in Natural Language](https://arxiv.org/html/2609.30428v1) | 2026 | Paper · [Project](https://zacravichandran.github.io/CLUE) | — |
+| [ActiveMoMa: Distilling Verified Active Recovery for Efficient Agentic Mobile Manipulation](https://arxiv.org/abs/2612.03729) | 2026 | Paper · [Project](https://activemoma.github.io/) | <a href="https://github.com/Gamma-Robot/ActiveMoMa"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [AdaRSI: On-Demand Recursive Self-Improvement for Embodied Agents](https://arxiv.org/abs/2610.20474) | 2026 | Paper | — |
 | [Flexible but Fragile: Agentic AI for Robot Control: Flexible but Still Fragile](https://doi.org/10.1609/aaaiss.v8i1.42578) | 2026 | Paper | — |
 | [Industrial SDI: Agentic Neuro-Symbolic Planning and Commissioning for Human-in-the-Loop Industrial Robotics with Digital Twins](https://arxiv.org/abs/2606.08214) | 2026 | Paper | — |
