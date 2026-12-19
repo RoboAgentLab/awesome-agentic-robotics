@@ -703,6 +703,7 @@ GALATEA is included for deployment-time video motion planning through a fixed le
 | [RAX: Scaling Online Exploration for Robot Agents](https://arxiv.org/abs/2610.22496) | 2026 | Paper | <a href="https://github.com/robot-agent-exploration/rax/tree/real/franka"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [SEAR: Self-Evolving Agentic Robotics](https://arxiv.org/abs/2610.18792) | 2026 | Paper | [Code pending release](https://github.com/Self-Evolving-Agentic-Robotics/SEAR) |
 | [Physical Coding: Self-Evolving Coding Agents: From Digital Programs to Physical-World Intelligence](https://arxiv.org/abs/2609.35432) | 2026 | Paper | — |
+| [SkyRUA: Turn a Computer-Use Agent into a Robot-Use Agent](https://github.com/HexaFuture/SkyRUA) | 2026 | Repository · [Related harness: HexaShell](https://github.com/HexaFuture/HexaShell) | — |
 | [STAGE: Stage by Stage: Coordinating Vision-Language-Action Policy and Code-as-Policy for Long-Horizon Manipulation](https://arxiv.org/abs/2611.35981) | 2026 | Paper | — |
 | [SUTO: Failure-Localized Reasoning for Robot Task Planning and Execution](https://openreview.net/forum?id=BCdDYO0jo9) | 2026 | Paper | — |
 | [The Harness: One Agent Harness for Anything that Acts](https://web.eecs.umich.edu/~stellayu/publication/doc/2026harnessCoRLL.pdf) | 2026 | Paper · [Project](https://harness.lmms-lab.com/) | <a href="https://github.com/EvolvingLMMs-Lab/the-harness"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
