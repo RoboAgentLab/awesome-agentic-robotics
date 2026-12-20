@@ -90,6 +90,7 @@ An improvement to a tool's internal algorithm differs from a change to its calli
 | [ME-Brain-RSI: A Dual-Harness Framework for Self-Evolving Embodied Agents](https://machembodied.com/ME-Brain/ME-Brain-RSI/index.html) | 2026 | Blog | — |
 | [MEMENTO: Memory-Guided Memetic Code-as-Policy Evolution](https://arxiv.org/abs/2607.22832) | 2026 | Paper | <a href="https://github.com/sygkounas/MEMENTO"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [META-Robot: Self-Cognition and Capability Scaling in Agentic Robots](https://arxiv.org/abs/2610.41868) | 2026 | Paper | — |
+| [Narcissus: Any-Video, Any-Robot Real-to-Sim for Sim-to-Real Agent Evolution](https://arxiv.org/abs/2612.26114) | 2026 | Paper · [Project](https://jin-cao-tma.github.io/narcissus/) | — |
 | [PhysEvo: Astra Can Act, Let It](https://arxiv.org/abs/2610.08995) | 2026 | Paper | — |
 | [Black AI Physical RSI: Physical RSI: Self-Improving Robot Control Programs via Tree Search](https://www.blackai.co.jp/blog/physical-rsi-agent-as-a-policy) | 2026 | Technical report · [Cross-robot and cross-task transfer](https://www.blackai.co.jp/blog/physical-rsi-new-robot-new-tasks) | — |
 | [PhysicalRSI: PhysicalRSI 1.0: Recursive Self-Harness for Scaling Embodied Skills](https://mmlab.hk/research/PhysicalRSI) | 2026 | Project / report | <a href="https://github.com/PhysicalRSI/PhysicalRSI"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
