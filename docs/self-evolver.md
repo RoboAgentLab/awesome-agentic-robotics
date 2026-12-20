@@ -300,6 +300,7 @@ An improvement to a tool's internal algorithm differs from a change to its calli
 | [BenchMend: Agent-Guided Instruction Repair for Robotics Benchmarks](https://tianqi-zh.github.io/BenchMend/) | 2026 | Project / report | — |
 | [ChronoAgentic: A Code-based Multi-Agent World Simulator for Physically Grounded Simulation Construction](https://arxiv.org/abs/2605.14398) | 2026 | Paper | — |
 | [Cléo: From Robot-Use To Robot-Dev Agents](https://arxiv.org/abs/2612.07934v1) | 2026 | Paper · [Project](https://cleo.blog/) | — |
+| [CoDA: Co-Evolution of Data Engines and Action Policies](https://arxiv.org/abs/2610.22362) | 2026 | Paper | — |
 | [CoDimRecon: Agentic Reconstruction of Sim-Ready 3D Scenes with Deformable Curves, Surfaces, and Volumes](https://arxiv.org/abs/2609.36024) | 2026 | Paper | — |
 | [Embodied-BenchForge: A Closed-Loop Agentic Workflow for Embodied Benchmark Construction](https://arxiv.org/abs/2609.13082) | 2026 | Paper | — |
 | [EmbodiedSmith: Scaling Embodied Data through Recursive Self-Improvement Flywheel in Simulation](https://arxiv.org/abs/2610.07969) | 2026 | Paper | — |
@@ -456,6 +457,7 @@ An improvement to a tool's internal algorithm differs from a change to its calli
 | [AgentCanvas: Automating the Design of Embodied Agent Architectures](https://arxiv.org/abs/2606.30111) | 2026 | Paper | <a href="https://github.com/jianzhou0420/AgentCanvas"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [EMHO: EMbodied Agent Harness Optimization via Experience Traces](https://arxiv.org/abs/2610.08432) | 2026 | Paper · [Project](https://hyunjung00.github.io/emho/) | — |
 | [SERA: From VLM Planners to Robotic Agents: Self-Evolving Harnesses for History-Dependent Manipulation](https://arxiv.org/abs/2610.29560) | 2026 | Paper | <a href="https://github.com/StevenKKXS/SERA"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
+| [Grounded RSI: Grounded Recursive Self-Improvement of Robot Agents](https://arxiv.org/abs/2611.39595) | 2026 | Paper | <a href="https://github.com/Fibonaccirabbit/GroundedRSI"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [Hierarchical MAP: Hierarchical LLM-Based Multi-Agent Framework with Prompt Optimization for Multi-Robot Task Planning](https://arxiv.org/abs/2602.21670v1) | 2026 | Paper | — |
 | [Hyperagents](https://arxiv.org/abs/2603.19461) | 2026 | Paper | <a href="https://github.com/facebookresearch/Hyperagents"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [SceneEvolve: Learning to Code the World: Harness Evolution for Compositional 3D Reconstruction](https://arxiv.org/abs/2610.37046) | 2026 | Paper | <a href="https://github.com/haoyu-agent/SceneEvolve_Code"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
@@ -501,6 +503,8 @@ These non-robotics works examine research-agent succession, automated research, 
 - [ContinualDrive](https://lzrbit.github.io/continualdrive/) — Evaluation context. The benchmark compares continually updated planners against their deployed checkpoints on nuPlan logs, including closed-loop release criteria.
 - [LoopedWSP](https://mbzuai-oryx.github.io/LoopedWSP/) — Method context. A coding agent writes a recurrent transformer’s weights from scratch for shortest-path reasoning on Maze-Hard.
 - [MORSE](https://arxiv.org/abs/2611.30011) — An editor revises memory code and validates candidates on held-out video streams. The downstream evaluation measures video question answering, including driving footage.
+- [Robot Simulation RSI](https://wangjingbo1219.github.io/robot_simulation_rsi_lecture/) — Lecture and bibliography on the simulation-to-hardware improvement loop. Distinguishes gains in the artifact or policy from verified improvement in the process that improves it.
 - [Weight-Space Programming](https://rikiyat.github.io/blog/weight-space-programming/) — Method source. Experiment 4 edits a PPO car policy using a failed Kinetix rollout; all 1,024 reported tests succeed. The linked Qwen checkpoint belongs to a separate language-model experiment.
+- [Who Improves the Robot?](https://arxiv.org/abs/2610.18842) — Related survey on physical recursive self-improvement. Its L0–L5 framework separates task adaptation, retained capability, and independent evidence of improved improvement procedures.
 
 [Back to overview](../README.md)

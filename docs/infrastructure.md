@@ -32,11 +32,13 @@ Evaluation resource: [HandsOn](https://llltttwww.github.io/HandsOn-website/) ([p
 | [Real2Sim System-ID: Agentic real-to-sim reconstruction from robot demonstrations](https://x.com/Lingxiao234/status/2096992059731443923) | 2026 | Demonstration report | — |
 | [Agentic Real2Sim: Physics-based World Modeling with Vision-Language Agents](https://arxiv.org/abs/2607.19190) | 2026 | Paper | <a href="https://github.com/agentic-real2sim/agentic_real2sim"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [Agentic RSR: Real-to-Sim-to-Real through Scene Reconstruction and Execution-Grounded Robot Policies](https://arxiv.org/abs/2610.10479) | 2026 | Paper | — |
+| [ALDER: Discovering the Laws of a World by Acting in It](https://arxiv.org/abs/2609.33728) | 2026 | Paper | — |
 | [ARSTAG: An Agentic Real2Sim2Real System for Task-Specific Robot Data Generation](https://arxiv.org/abs/2609.24563) | 2026 | Paper | — |
 | [Articraft: An Agentic System for Scalable Articulated 3D Asset Generation](https://arxiv.org/abs/2605.15187) | 2026 | Paper | <a href="https://github.com/articraftresearch/Articraft"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [Sharpa Pen RL: Autonomous construction and training of a Sharpa pen-spinning task](https://x.com/walterzhu8/status/2100212420840989112) | 2026 | Demonstration report | — |
 | [Awomo-SimDataEngine: Agentic Simulation-ReadyWorld Generation](https://arxiv.org/abs/2610.02274) | 2026 | Paper | — |
 | [ChronoAgentic: A Code-based Multi-Agent World Simulator for Physically Grounded Simulation Construction](https://arxiv.org/abs/2605.14398) | 2026 | Paper | — |
+| [CUE: Closing the Dynamics Gap through Self-Directed Robotic Interaction](https://arxiv.org/abs/2611.02691) | 2026 | Paper · [Project](https://cue-dynamics.github.io/) | — |
 | [Cléo: From Robot-Use To Robot-Dev Agents](https://arxiv.org/abs/2612.07934v1) | 2026 | Paper · [Project](https://cleo.blog/) | — |
 | [Code2RSI: Towards Recursive Self-Improvement for Real-to-Sim Code World Models](https://arxiv.org/abs/2611.40749) | 2026 | Paper · [Project](https://aigeeksgroup.github.io/Code2RSI/) | <a href="https://github.com/AIGeeksGroup/Code2RSI"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [CoDimRecon: Agentic Reconstruction of Sim-Ready 3D Scenes with Deformable Curves, Surfaces, and Volumes](https://arxiv.org/abs/2609.36024) | 2026 | Paper | — |
@@ -51,8 +53,10 @@ Evaluation resource: [HandsOn](https://llltttwww.github.io/HandsOn-website/) ([p
 | [EmbodiedSmith: Scaling Embodied Data through Recursive Self-Improvement Flywheel in Simulation](https://arxiv.org/abs/2610.07969) | 2026 | Paper | — |
 | [EmbodiedSWE: Coding Agents for Long Horizon Dexterous Robotics](https://arxiv.org/abs/2609.27308) | 2026 | Paper | <a href="https://github.com/EmbodiedSWE/EmbodiedSWE"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [EmbodiRSI: Recursive Self-Improvement for Data-Efficient Robot Adaptation](https://arxiv.org/abs/2609.38905) | 2026 | Paper | — |
+| [EMPIRIC: Experiment-Driven Learning of Residual World Models for Robot Planning](https://arxiv.org/abs/2609.35047) | 2026 | Paper · [Project](https://yichao-liang.github.io/empiric/) | — |
 | [F4R: Failure-Driven Recognition, Reconstruction, Refinement, and Redeployment for Continual Robot Self-Improvement](https://arxiv.org/abs/2609.35575) | 2026 | Paper | — |
 | [FATE: Closed-Loop Feasibility-Aware Task Generation with Active Repair for Physically Grounded Robotic Curricula](https://arxiv.org/abs/2603.01505) | 2026 | Paper | — |
+| [FCTS: Failure-Guided Curriculum Tree Search Over Generated Terrain for Legged Parkour](https://arxiv.org/abs/2610.22619) | 2026 | Paper | — |
 | [GATOR: Generative and Agentic 3D Object Reconstruction From Casual Images](https://arxiv.org/abs/2610.11215) | 2026 | Paper · [Project](https://research.nvidia.com/labs/lpr/gator/) | — |
 | [Gemini 4 Argon: Gemini 4 Argon for Robotics](https://developers.googleblog.com/gemini-4-argon-for-robotics/) | 2026 | Project / report | — |
 | [Genie Sim: Genie Sim 3.0 : A High-Fidelity Comprehensive Simulation Platform for Humanoid Robot](https://arxiv.org/abs/2601.02078) | 2026 | Paper | <a href="https://github.com/AgibotTech/genie_sim"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
@@ -64,6 +68,7 @@ Evaluation resource: [HandsOn](https://llltttwww.github.io/HandsOn-website/) ([p
 | [HomeBody: A Humanoid That Explores, Remembers, and Acts on Its Own](https://tml.stanford.edu/homebody/) | 2026 | Project / report | <a href="https://github.com/Stanford-TML/homebody"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [LiteReality-Agent: An Agentic System for Interactable 3D Indoor Scene Reconstruction](https://arxiv.org/abs/2610.01863) | 2026 | Paper · [Project](https://litereality.github.io/agent/) | <a href="https://github.com/LiteReality/LiteReality-Agent"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [LLMPhy: Parameter-Identifiable Physical Reasoning Combining Large Language Models and Physics Engines](https://arxiv.org/abs/2411.08027) | 2026 | Paper · [Project](https://www.merl.com/research/highlights/LLMPhy) | <a href="https://github.com/merlresearch/llmphy"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
+| [ARPG: LLMs as MDP Designers: A Dependency-Aware Agentic Framework for Automated Robot Policy Generation](https://arxiv.org/abs/2611.04974) | 2026 | Paper | — |
 | [ManipEvalAgent: Promptable and Efficient Evaluation Framework for Robotic Manipulation Policies](https://proceedings.iclr.cc/paper_files/paper/2026/file/8833c8aa10542d24d693bbaf6a4598f5-Paper-Conference.pdf) | 2026 | Paper | — |
 | [PhyScensis: Physics-Augmented LLM Agents for Complex Physical Scene Arrangement](https://arxiv.org/abs/2602.14968) | 2026 | Paper | — |
 | [PhysHow: Grounding Procedural Knowledge into Physical Experience](https://arxiv.org/abs/2612.17324) | 2026 | Paper · [Project](https://physhow.github.io/) · [PhysHow-Studio dataset](https://huggingface.co/datasets/PhysHow/PhysHow-Studio) | <a href="https://github.com/PhysHow/PhysHow"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
@@ -106,6 +111,7 @@ Evaluation resource: [HandsOn](https://llltttwww.github.io/HandsOn-website/) ([p
 | [Text2MuJoCo](https://github.com/ShawnJoeng/Text2Mujoco) | 2026 | Repository | <a href="https://github.com/ShawnJoeng/Text2Mujoco"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [Adaptive Environment Generation: Towards Adaptive Environment Generation for Training Embodied Agents](https://arxiv.org/abs/2602.06366) | 2026 | Paper | — |
 | [Artisan: Towards Physically Grounded Articulated 3D Assets: A Multi-Agent Pipeline and Benchmark](https://arxiv.org/abs/2610.13947) | 2026 | Paper · [Project](https://physicalvision.github.io/artisan/) | <a href="https://github.com/physicalvision/artisan"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
+| [TwinScaler: Scaling Up Real-world Robot Demonstrations via Automated Digital Twin Reconstruction, Identification, and Simulation](https://arxiv.org/abs/2611.41005) | 2026 | Paper · [Project](https://dexhand.github.io/TwinScaler_Official/) | — |
 | [USDCraft: Geometrically Grounded Programmatic Modeling of Articulated 3D Assets for Simulation](https://arxiv.org/abs/2610.11322) | 2026 | Paper · [Project](https://xingyoujun.github.io/usdcraft/) | — |
 | [V-CAGE: Vision-Closed-Loop Agentic Generation Engine for Robotic Manipulation](https://arxiv.org/abs/2604.09036) | 2026 | Paper | — |
 | [V-Dreamer: Automating Robotic Simulation and Trajectory Synthesis via Video Generation Priors](https://arxiv.org/abs/2603.18811) | 2026 | Paper | — |
@@ -212,6 +218,7 @@ Evaluation resource: [HandsOn](https://llltttwww.github.io/HandsOn-website/) ([p
 | [TREAD: Task Robustness via Re-Labelling Vision-Action Robot Data](https://arxiv.org/abs/2606.10918) | 2026 | Paper | — |
 | [Tether: Autonomous Functional Play with Correspondence-Driven Trajectory Warping](https://arxiv.org/abs/2603.03278) | 2026 | Paper | <a href="https://github.com/tether-research/tether"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [A²-MEAS: Toward the Era of Agentic Embodied Intelligence](https://arxiv.org/abs/2611.09124) | 2026 | Paper · [Project](https://a2-meas.github.io/) | <a href="https://github.com/AutoLab-SAI-SJTU/A2MEAS"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
+| [TwinScaler: Scaling Up Real-world Robot Demonstrations via Automated Digital Twin Reconstruction, Identification, and Simulation](https://arxiv.org/abs/2611.41005) | 2026 | Paper · [Project](https://dexhand.github.io/TwinScaler_Official/) | — |
 | [Uni-Skill: Building Self-Evolving Skill Repository for Generalizable Robotic Manipulation](https://arxiv.org/abs/2603.02623) | 2026 | Paper | — |
 | [V-CAGE: Vision-Closed-Loop Agentic Generation Engine for Robotic Manipulation](https://arxiv.org/abs/2604.09036) | 2026 | Paper | — |
 | [V-Dreamer: Automating Robotic Simulation and Trajectory Synthesis via Video Generation Priors](https://arxiv.org/abs/2603.18811) | 2026 | Paper | — |
@@ -276,6 +283,7 @@ Evaluation resource: [HandsOn](https://llltttwww.github.io/HandsOn-website/) ([p
 | [EndoRSI: Physical-Evidence-Driven Recursive Improvement of Endoscopic Robot Policies](https://arxiv.org/abs/2610.13376) | 2026 | Paper | — |
 | [ENPIRE: Agentic Robot Policy Self-Improvement in the Real World](https://arxiv.org/abs/2606.19980) | 2026 | Paper | <a href="https://github.com/NVlabs/ENPIRE"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [EvoNav: Evolutionary Reward Function Design for Robot Navigation with Large Language Models](https://arxiv.org/abs/2605.11859) | 2026 | Paper | — |
+| [FCTS: Failure-Guided Curriculum Tree Search Over Generated Terrain for Legged Parkour](https://arxiv.org/abs/2610.22619) | 2026 | Paper | — |
 | [Demo2Reward: From Demonstrations to Rewards: Test-Time Prompt Optimization for VLM Reward Models](https://arxiv.org/abs/2606.00083) | 2026 | Paper | — |
 | [RoboCoach: From Digital to Physical: Digital Agents as Autonomous Coaches for Physical Intelligence](https://arxiv.org/abs/2601.21570) | 2026 | Paper | — |
 | [Gemini 4 Argon: Gemini 4 Argon for Robotics](https://developers.googleblog.com/gemini-4-argon-for-robotics/) | 2026 | Project / report | — |
@@ -286,6 +294,7 @@ Evaluation resource: [HandsOn](https://llltttwww.github.io/HandsOn-website/) ([p
 | [Hermes Embodied: Self-Improving Robotics via Hermes Agent](https://github.com/bryercowan/hermes-embodied) | 2026 | Repository | <a href="https://github.com/bryercowan/hermes-embodied"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [Hyperagents](https://arxiv.org/abs/2603.19461) | 2026 | Paper | <a href="https://github.com/facebookresearch/Hyperagents"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [Waddle: Introducing Waddle: Agents that Control Robots](https://waddlelabs.ai/research/introducing-waddle) | 2026 | Project / report | — |
+| [ARPG: LLMs as MDP Designers: A Dependency-Aware Agentic Framework for Automated Robot Policy Generation](https://arxiv.org/abs/2611.04974) | 2026 | Paper | — |
 | [Nautilus: From One Prompt to Plug-and-Play Robot Learning](https://arxiv.org/abs/2605.11665) | 2026 | Paper | — |
 | [Nebius Physical AI](https://github.com/nebius/nebius-physical-ai) | 2026 | Software | <a href="https://github.com/nebius/nebius-physical-ai"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [IDM: Predict Before You Modify: Learning Improvement Dynamics for Self-Evolving Agents](https://arxiv.org/abs/2610.13991) | 2026 | Paper | — |
@@ -324,6 +333,7 @@ Evaluation resource: [HandsOn](https://llltttwww.github.io/HandsOn-website/) ([p
 | [ARCHIE: Towards Autonomous Reinforcement Learning for Real-World Robotic Manipulation with Large Language Models](https://arxiv.org/abs/2503.04280) | 2025 | Paper | <a href="https://github.com/turcato-niccolo/towardsARL"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [CARD: A Large Language Model-Driven Reward Design Framework via Dynamic Feedback for Reinforcement Learning](https://arxiv.org/abs/2410.14660) | 2024 | Paper | — |
 | [Agentic Skill Discovery](https://arxiv.org/abs/2405.15019) | 2024 | Paper | <a href="https://github.com/xf-zhao/Agentic-Skill-Discovery"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
+| [AnyBipe: An End-to-End Framework for Training and Deploying Bipedal Robots Guided by Large Language Models](https://arxiv.org/abs/2409.08904) | 2024 | Paper | — |
 | [Code as Reward: Empowering Reinforcement Learning with VLMs](https://proceedings.mlr.press/v235/venuto24a.html) | 2024 | Paper | — |
 | [CurricuLLM: Automatic Task Curricula Design for Learning Complex Robot Skills using Large Language Models](https://arxiv.org/abs/2409.18382) | 2024 | Paper | <a href="https://github.com/labicon/CurricuLLM"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [DrEureka: Language Model Guided Sim-To-Real Transfer](https://doi.org/10.15607/rss.2024.xx.094) | 2024 | Paper | <a href="https://github.com/eureka-research/DrEureka"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
@@ -473,6 +483,7 @@ Evaluation resource: [HandsOn](https://llltttwww.github.io/HandsOn-website/) ([p
 - [ClothDojo](https://arxiv.org/abs/2611.01190) · [Code](https://github.com/clothdojo/clothdojo.github.io) — A garment manipulation simulation and data-generation resource. A fine-tuned VLA uses NOCS observations to generate trajectories that are filtered by task-specific success criteria and re-rendered as RGB; these fixed policy and filtering stages do not establish agent-directed workflow decisions.
 - [Embodied Analysis](https://embodiedanalysis.com/articles/action-model-eval-method) — Human judges compare paired execution videos by progress and efficiency. Published simulation results aggregate pairwise preferences into Elo scores.
 - [FoosBench](https://arxiv.org/abs/2612.15836) — Supporting real-robot foosball benchmark with a responsive opponent and dynamic timing, not a new taxonomy configuration by itself.
+- [GPUPhysBench](https://arxiv.org/abs/2609.35639) — Supporting evaluation reference for coding agents that implement and optimize GPU physics simulation; does not benchmark a robot agent's task performance.
 - [GroundedPlanBench](https://icra2026-rigorous-perception.github.io/pdf/jung2026b.pdf) — Models produce spatially grounded action plans that are compared with annotated references. The benchmark supplies evidence about planning outputs.
 - [hiBench](https://github.com/humanoidintelligence/hiBench) · [Code](https://github.com/humanoidintelligence/hiBench) — A supporting evaluation harness for episode-level agents and stepwise policies. It applies each suite’s existing protocol and verdict, keeps agent self-reports out of scoring, and stops commands after termination. Not a demonstrated agentic evaluator; the early release has no model baselines.
 - [LIBERO-RECOVER](https://arxiv.org/abs/2609.05178) — Supporting recovery benchmark using supplied failure states from simulated rollouts. Evaluates whether the policy resumes and completes the task, not whether a deployed agent autonomously detects the failure.
