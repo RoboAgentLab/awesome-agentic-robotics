@@ -168,6 +168,7 @@ Evaluation resource: [HandsOn](https://llltttwww.github.io/HandsOn-website/) ([p
 | [DaP: Dataset as Policy: Generalizing Dexterity through Agentic Composition](https://arxiv.org/abs/2612.14378) | 2026 | Paper · [Project](https://jingliangli.com/DaP/) | — |
 | [DemoFoundry: Toward Scalable Photorealistic Robot Data with Coding Agents and Generative Rendering](https://arxiv.org/abs/2611.34671) | 2026 | Paper · [Project](https://robbinw.github.io/DemoFoundry-Web/) | <a href="https://github.com/RobbinW/DemoFoundry"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [DexAgent: An Agentic Human2Sim2Robot Framework for Dexterous Manipulation with Self-Evolving Tool Library](https://arxiv.org/abs/2609.35318) | 2026 | Paper | <a href="https://github.com/dexagent1/DexAgent"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
+| [DexTutor: Coding Agents Are Scalable Teachers for Dexterous Visuomotor Policies](https://dextutor.github.io/) | 2026 | Project | — |
 | [EmbodiedClaw: Conversational Workflow Execution for Embodied AI Development](https://arxiv.org/abs/2604.13800) | 2026 | Paper | — |
 | [EmbodiedSWE: Coding Agents for Long Horizon Dexterous Robotics](https://arxiv.org/abs/2609.27308) | 2026 | Paper | <a href="https://github.com/EmbodiedSWE/EmbodiedSWE"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [EmbodiRSI: Recursive Self-Improvement for Data-Efficient Robot Adaptation](https://arxiv.org/abs/2609.38905) | 2026 | Paper | — |
@@ -372,6 +373,7 @@ Evaluation resource: [HandsOn](https://llltttwww.github.io/HandsOn-website/) ([p
 | [Poker / Research Replication: Chapter 2: Towards an agent-native CERN of AI robotics](https://pokeandwiggle.com/blog/agent-native-cern-of-ai-robotics) | 2026 | Technical report · [Project](https://pokeandwiggle.com/) · [Replication results](https://pokeandwiggle.com/research-replication) | — |
 | [Robo-COP: Co-Evolving Robot Orchestrators and Policies through Deployment](https://arxiv.org/abs/2610.09228) | 2026 | Paper | — |
 | [CoDimRecon: Agentic Reconstruction of Sim-Ready 3D Scenes with Deformable Curves, Surfaces, and Volumes](https://arxiv.org/abs/2609.36024) | 2026 | Paper | — |
+| [DexTutor: Coding Agents Are Scalable Teachers for Dexterous Visuomotor Policies](https://dextutor.github.io/) | 2026 | Project | — |
 | [e2RUA: Evaluating and Evolving Vision-Language Robot-Use Agents](https://arxiv.org/abs/2612.10501) | 2026 | Paper · [Project](https://bbbbhua1.github.io/e2RUA-page/) | <a href="https://github.com/roboquiz/roboquiz"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [Embodied-BenchForge: A Closed-Loop Agentic Workflow for Embodied Benchmark Construction](https://arxiv.org/abs/2609.13082) | 2026 | Paper | — |
 | [EmbodiedClaw: Conversational Workflow Execution for Embodied AI Development](https://arxiv.org/abs/2604.13800) | 2026 | Paper | — |
