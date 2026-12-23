@@ -18396,5 +18396,26 @@
         "url": "https://github.com/humanoidintelligence/hiBench"
       }
     ]
+  },
+  {
+    "id": "zhang2026asyncrua",
+    "short_name": "AsyncRUA",
+    "title": "Keep Moving, Robot",
+    "authors": [
+      "Shihua Zhang",
+      "Zhenxiong Tan",
+      "Shizun Wang",
+      "Qiuhong Shen",
+      "Xinchao Wang"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.35234",
+    "source_type": "Paper",
+    "categories": [
+      "O1 / A1 Code"
+    ],
+    "project_url": "https://suhzhang.github.io/AsyncRUA/",
+    "code_url": "https://github.com/SuhZhang/AsyncRUA",
+    "scope_note": "Overlaps frozen SPAR single-command inference and execution through one-step forecasts, fresh-observation command correction, and motion blending. Forecasted arm motion may start before correction; gripper changes wait for the updated command. Paired LIBERO simulation: 11.47 to 7.92 s mean episode time (1.45x speedup), 99.45% to 99.30% success. No physical-robot result is reported."
   }
 ]
