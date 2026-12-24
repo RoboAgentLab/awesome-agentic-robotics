@@ -771,6 +771,7 @@ GALATEA is included for deployment-time video motion planning through a fixed le
 
 | Work | Year | Source | Code |
 | --- | --- | --- | --- |
+| [TSAF: Think Slow, Act Fast: Distilling Slow Frontier Agents for Dynamic Manipulation](https://arxiv.org/abs/2612.32909) | 2026 | Paper · [Project](https://think-slow-act-fast.github.io/) | — |
 | [Can Jev Nav?](https://research.dimensional.org/system-one-navigation/) | 2026 | Technical Report | <a href="https://github.com/dimensionalOS/dimos"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [CMMR-VLN: Vision-and-Language Navigation via Continual Multimodal Memory Retrieval](https://arxiv.org/html/2603.07997) | 2026 | Paper | — |
 | [Jev Control: Code Owns the Simulation, Jev Owns the Evaluation](https://arxiv.org/abs/2610.01834) | 2026 | Paper | — |
