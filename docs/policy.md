@@ -771,7 +771,6 @@ GALATEA is included for deployment-time video motion planning through a fixed le
 
 | Work | Year | Source | Code |
 | --- | --- | --- | --- |
-| [TSAF: Think Slow, Act Fast: Distilling Slow Frontier Agents for Dynamic Manipulation](https://arxiv.org/abs/2612.32909) | 2026 | Paper · [Project](https://think-slow-act-fast.github.io/) | — |
 | [Can Jev Nav?](https://research.dimensional.org/system-one-navigation/) | 2026 | Technical Report | <a href="https://github.com/dimensionalOS/dimos"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [CMMR-VLN: Vision-and-Language Navigation via Continual Multimodal Memory Retrieval](https://arxiv.org/html/2603.07997) | 2026 | Paper | — |
 | [Jev Control: Code Owns the Simulation, Jev Owns the Evaluation](https://arxiv.org/abs/2610.01834) | 2026 | Paper | — |
@@ -793,6 +792,7 @@ GALATEA is included for deployment-time video motion planning through a fixed le
 | [RoverLab](https://github.com/juancamiloqhz/roverlab) | 2026 | Repository | <a href="https://github.com/juancamiloqhz/roverlab"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [SharedKV-BT: Node-Local Typed Decisions for Behavior-Tree Agents](https://arxiv.org/abs/2610.07327) | 2026 | Paper | — |
 | [STeP: Signal Temporal Logic for Precise Specifications for Action Generation with Vision Language Models](https://arxiv.org/html/2607.18580) | 2026 | Paper | — |
+| [TSAF: Think Slow, Act Fast: Distilling Slow Frontier Agents for Dynamic Manipulation](https://arxiv.org/abs/2612.32909) | 2026 | Paper · [Project](https://think-slow-act-fast.github.io/) | — |
 | [Thinking Faster: Direct Control vs Code as Policy vs PPO in Fast Dynamics](https://arxiv.org/abs/2612.06920) | 2026 | Paper · [Project](https://by-crux.github.io/thinking-faster/) | <a href="https://github.com/By-Crux/thinking-faster"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [Verifier-Mediated Coordination: Verifier-Mediated Multi-LLM Coordination for Multi-Robot Path Planning](https://arxiv.org/abs/2610.12761) | 2026 | Paper | — |
 | [MEMENTO-Personal: Embodied Agents Meet Personalization: Investigating Challenges and Solutions Through the Lens of Memory Utilization](https://arxiv.org/abs/2505.16348) | 2025 | Paper · [Project](https://connoriginal.github.io/MEMENTO) | <a href="https://github.com/Connoriginal/MEMENTO"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
