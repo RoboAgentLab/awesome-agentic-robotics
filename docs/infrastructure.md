@@ -55,6 +55,7 @@ Evaluation resource: [HandsOn](https://llltttwww.github.io/HandsOn-website/) ([p
 | [EmbodiedSWE: Coding Agents for Long Horizon Dexterous Robotics](https://arxiv.org/abs/2609.27308) | 2026 | Paper | <a href="https://github.com/EmbodiedSWE/EmbodiedSWE"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [EmbodiRSI: Recursive Self-Improvement for Data-Efficient Robot Adaptation](https://arxiv.org/abs/2609.38905) | 2026 | Paper | — |
 | [EMPIRIC: Experiment-Driven Learning of Residual World Models for Robot Planning](https://arxiv.org/abs/2609.35047) | 2026 | Paper · [Project](https://yichao-liang.github.io/empiric/) | — |
+| [EnRealWorld: 4D World Creation as Agentic Engineering](https://arxiv.org/abs/2611.36327) | 2026 | Paper · [Project](https://zihanguo1024.github.io/EnRealWorld/) | <a href="https://github.com/ZihanGuo1024/EnRealWorld"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [F4R: Failure-Driven Recognition, Reconstruction, Refinement, and Redeployment for Continual Robot Self-Improvement](https://arxiv.org/abs/2609.35575) | 2026 | Paper | — |
 | [FATE: Closed-Loop Feasibility-Aware Task Generation with Active Repair for Physically Grounded Robotic Curricula](https://arxiv.org/abs/2603.01505) | 2026 | Paper | — |
 | [FCTS: Failure-Guided Curriculum Tree Search Over Generated Terrain for Legged Parkour](https://arxiv.org/abs/2610.22619) | 2026 | Paper | — |
@@ -392,6 +393,7 @@ Evaluation resource: [HandsOn](https://llltttwww.github.io/HandsOn-website/) ([p
 | [EmbodiRSI: Recursive Self-Improvement for Data-Efficient Robot Adaptation](https://arxiv.org/abs/2609.38905) | 2026 | Paper | — |
 | [EmbodiSafety: Benchmarking Risk Understanding and Response in Embodied AI](https://arxiv.org/abs/2611.33054) | 2026 | Paper · [Project](https://embodisafety.github.io/) | <a href="https://github.com/embodisafety/embodiSafety"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [ENPIRE: Agentic Robot Policy Self-Improvement in the Real World](https://arxiv.org/abs/2606.19980) | 2026 | Paper | <a href="https://github.com/NVlabs/ENPIRE"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
+| [EnRealWorld: 4D World Creation as Agentic Engineering](https://arxiv.org/abs/2611.36327) | 2026 | Paper · [Project](https://zihanguo1024.github.io/EnRealWorld/) | <a href="https://github.com/ZihanGuo1024/EnRealWorld"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [HALTER: From Rollout to Reset: A Graph-Based Harness for Autonomous Long-Horizon Manipulation Evaluation](https://arxiv.org/abs/2609.19413) | 2026 | Paper | — |
 | [HARBOR: A Harness Framework for Agentic Robot Reinforcement Learning](https://arxiv.org/abs/2606.08610) | 2026 | Paper | <a href="https://github.com/supersglzc/harbor-rl"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [HHH Robots: Helpful, Honest, and Harmless Robots](https://alignment.anthropic.com/2026/hhh-robots/) | 2026 | Evaluation report | — |
