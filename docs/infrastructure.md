@@ -194,6 +194,7 @@ Evaluation resource: [HandsOn](https://llltttwww.github.io/HandsOn-website/) ([p
 | [InterHarness: Agentic Synthesis of Diverse Dexterous Humanoid Loco-Manipulation](https://zhuyf456.github.io/InterHarness/) | 2026 | Project · [Dataset](https://huggingface.co/datasets/yufeizhu/InterHarness) | — |
 | [Waddle: Introducing Waddle: Agents that Control Robots](https://waddlelabs.ai/research/introducing-waddle) | 2026 | Project / report | — |
 | [GLIDE: Learning Beyond What Humans Can Demonstrate](https://arxiv.org/abs/2609.24996) | 2026 | Paper | — |
+| [MidRobo: Verifiable Data Synthesis and Mid-Training for Embodied Coding Agents](https://arxiv.org/abs/2612.43021) | 2026 | Paper · [Project](https://humyushi.github.io/MidRobo/) · [Model weights](https://huggingface.co/perkzzzz/MidRobo) | <a href="https://github.com/HumyuShi/MidRobo"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [MimicAgent: Quadruped Skills via Prompt-to-Trajectory Generation](https://arxiv.org/abs/2609.24145) | 2026 | Paper | <a href="https://github.com/Luckykantnayak/mimicagent-humnaoid"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [MobiAgent: Dual-Loop Recursive Policy Self-Improvement for Long-Horizon Mobile Manipulation](https://arxiv.org/abs/2610.03476) | 2026 | Paper | <a href="https://github.com/kaiknower/MobiAgent"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [Multimodal BT: Multimodal Behavior Tree Generation: A Small Vision-Language Model for Robot Task Planning](https://arxiv.org/abs/2603.06084) | 2026 | Paper | — |
@@ -308,6 +309,7 @@ Evaluation resource: [HandsOn](https://llltttwww.github.io/HandsOn-website/) ([p
 | [Hyperagents](https://arxiv.org/abs/2603.19461) | 2026 | Paper | <a href="https://github.com/facebookresearch/Hyperagents"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [Waddle: Introducing Waddle: Agents that Control Robots](https://waddlelabs.ai/research/introducing-waddle) | 2026 | Project / report | — |
 | [ARPG: LLMs as MDP Designers: A Dependency-Aware Agentic Framework for Automated Robot Policy Generation](https://arxiv.org/abs/2611.04974) | 2026 | Paper | — |
+| [MidRobo: Verifiable Data Synthesis and Mid-Training for Embodied Coding Agents](https://arxiv.org/abs/2612.43021) | 2026 | Paper · [Project](https://humyushi.github.io/MidRobo/) · [Model weights](https://huggingface.co/perkzzzz/MidRobo) | <a href="https://github.com/HumyuShi/MidRobo"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [Nautilus: From One Prompt to Plug-and-Play Robot Learning](https://arxiv.org/abs/2605.11665) | 2026 | Paper | — |
 | [Nebius Physical AI](https://github.com/nebius/nebius-physical-ai) | 2026 | Software | <a href="https://github.com/nebius/nebius-physical-ai"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [IDM: Predict Before You Modify: Learning Improvement Dynamics for Self-Evolving Agents](https://arxiv.org/abs/2610.13991) | 2026 | Paper | — |
