@@ -56,8 +56,6 @@ Evaluation resource: [HandsOn](https://llltttwww.github.io/HandsOn-website/) ([p
 
 Agents use feedback to make changes retained for later tasks or development.
 
-Related context: SceneEvolve studies reconstruction-harness evolution in a non-robotics setting; it has no robot-task evaluation. It is listed under Execution Workflows as a methodological example.
-
 | Family | Retained update targets |
 | --- | --- |
 | Iterative Artifact Refinement | Programs and skills; knowledge and memory; rewards; environments and datasets; robot morphology |
