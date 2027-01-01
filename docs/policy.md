@@ -974,6 +974,7 @@ Entries with a documented execution category carry an A1, A2 or A3 label.
 | Work | Year | Source | Code |
 | --- | --- | --- | --- |
 | [PAW-GEN-10-Agentic: Chapter 3: An agentic robotics fable \[A3\]](https://pokeandwiggle.com/blog/agentic-robotics) | 2026 | Technical report · [Project](https://pokeandwiggle.com/) · [Leaderboard](https://pokeandwiggle.com/leaderboard) | — |
+| [LSP: Latent Space Programming](https://latent-space-programming.github.io/) | 2026 | Project / report · [Simulated policy steering](https://latent-space-programming.github.io/#policy) · [Illustrative robot-video edits](https://latent-space-programming.github.io/#robot-data) | — |
 | [Black AI Physical RSI: Physical RSI: Self-Improving Robot Control Programs via Tree Search \[A3\]](https://www.blackai.co.jp/blog/physical-rsi-agent-as-a-policy) | 2026 | Technical report · [Cross-robot and cross-task transfer](https://www.blackai.co.jp/blog/physical-rsi-new-robot-new-tasks) | — |
 | [COLADA: Continual Robot Skill and Task Learning via Dialogue](https://arxiv.org/abs/2409.03166) | 2024 | Paper | — |
 | [Plan-Seq-Learn: Language Model Guided RL for Solving Long Horizon Robotics Tasks \[A1\]](https://arxiv.org/abs/2405.01534) | 2024 | Paper | <a href="https://github.com/mihdalal/planseqlearn"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
