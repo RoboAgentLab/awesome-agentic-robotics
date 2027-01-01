@@ -58,7 +58,6 @@ Evaluation resource: [HandsOn](https://llltttwww.github.io/HandsOn-website/) ([p
 | [F4R: Failure-Driven Recognition, Reconstruction, Refinement, and Redeployment for Continual Robot Self-Improvement](https://arxiv.org/abs/2609.35575) | 2026 | Paper | — |
 | [FATE: Closed-Loop Feasibility-Aware Task Generation with Active Repair for Physically Grounded Robotic Curricula](https://arxiv.org/abs/2603.01505) | 2026 | Paper | — |
 | [FCTS: Failure-Guided Curriculum Tree Search Over Generated Terrain for Legged Parkour](https://arxiv.org/abs/2610.22619) | 2026 | Paper | — |
-| [GATOR: Generative and Agentic 3D Object Reconstruction From Casual Images](https://arxiv.org/abs/2610.11215) | 2026 | Paper · [Project](https://research.nvidia.com/labs/lpr/gator/) | — |
 | [Gemini 4 Argon: Gemini 4 Argon for Robotics](https://developers.googleblog.com/gemini-4-argon-for-robotics/) | 2026 | Project / report | — |
 | [Genie Sim: Genie Sim 3.0 : A High-Fidelity Comprehensive Simulation Platform for Humanoid Robot](https://arxiv.org/abs/2601.02078) | 2026 | Paper | <a href="https://github.com/AgibotTech/genie_sim"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [GenPHRI: Agentic Generative Simulation for Physical Human-Robot Interaction](https://arxiv.org/abs/2604.08664) | 2026 | Paper | — |
@@ -437,7 +436,6 @@ Evaluation resource: [HandsOn](https://llltttwww.github.io/HandsOn-website/) ([p
 | [HomeSafeBench: Benchmarking Embodied Vision-Language Models in Free-Exploration Home Safety Inspection](https://arxiv.org/abs/2509.23690) | 2025 | Paper | <a href="https://github.com/BITHLP/HomeSafeBench"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [SafeMind: Benchmarking and Mitigating Safety Risks in Embodied LLM Agents](https://arxiv.org/abs/2509.25885) | 2025 | Paper | — |
 | [SENTINEL-Formal: SENTINEL: A Multi-Level Formal Framework for Safety Evaluation of Foundation Model-based Embodied Agents](https://arxiv.org/abs/2510.12985) | 2025 | Paper | — |
-| [EARBench: Towards Evaluating Physical Risk Awareness for Task Planning of Foundation Model-based Embodied AI Agents](https://arxiv.org/abs/2408.04449) | 2024 | Paper · [Project](https://github.com/zihao-ai/EARBench) | <a href="https://github.com/zihao-ai/EARBench"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [Critical Scenario Testing: Exploring Critical Testing Scenarios for Decision-Making Policies: An LLM Approach](https://arxiv.org/abs/2412.06684) | 2024 | Paper | — |
 | [RoboPAIR: Jailbreaking LLM-Controlled Robots](https://arxiv.org/abs/2410.13691) | 2024 | Paper · [Project](https://robopair.org/) | <a href="https://github.com/arobey1/robopair"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [SafeAgentBench: A Benchmark for Safe Task Planning of Embodied LLM Agents](https://arxiv.org/abs/2412.13178) | 2024 | Paper · [Project](https://safeagentbench.github.io/) | <a href="https://github.com/shengyin1224/SafeAgentBench"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
