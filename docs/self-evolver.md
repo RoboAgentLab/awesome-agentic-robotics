@@ -362,6 +362,7 @@ An improvement to a tool's internal algorithm differs from a change to its calli
 
 | Work | Year | Source | Code |
 | --- | --- | --- | --- |
+| [DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models](https://arxiv.org/abs/2612.51192) | 2026 | Paper · [Project](https://projects.thelabone.org/dreamone/) | — |
 | [AdaRSI: On-Demand Recursive Self-Improvement for Embodied Agents](https://arxiv.org/abs/2610.20474) | 2026 | Paper | — |
 | [AgentMimic: Cross-Embodiment Transfer for Humanoid Whole-Body Control with Agentic Weight Editing](https://arxiv.org/abs/2612.12289) | 2026 | Paper · [Project](https://agentmimic.github.io/) | <a href="https://github.com/jasoon-chen/AgentMimic"><img src="../assets/github.svg" width="18" height="18" alt="GitHub" /></a> |
 | [AstraForge: Continual Learning Capability Evolution by Efficient Weight Space Programming](https://arxiv.org/abs/2612.21586) | 2026 | Paper | — |

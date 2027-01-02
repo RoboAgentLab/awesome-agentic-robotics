@@ -16807,10 +16807,10 @@
     "short_name": "Ora (Amazon FAR)",
     "title": "Ora: Real-Time, Long-Context Robot Intelligence",
     "year": 2026,
-    "url": "https://ora-omni.github.io/",
+    "url": "https://arxiv.org/abs/2612.49210",
     "project_url": "https://ora-omni.github.io/",
     "code_url": "https://github.com/amazon-far/Ora",
-    "source_type": "Project / report",
+    "source_type": "Paper",
     "categories": [
       "O1 / A1 Code"
     ],
@@ -16824,7 +16824,25 @@
         "url": "https://huggingface.co/spaces/Amazon-FAR/Ora"
       }
     ],
-    "scope_note": "A 9B vision-language-action policy interleaves free-form reasoning and native robot action tokens, directly driving two arms. DFlash2 is a speculative token drafter, not a separate action planner. The open release includes policy and drafter checkpoints; the technical report is listed as forthcoming. This work is unrelated to ORA: Open Robot-Use Agents."
+    "scope_note": "ROMA unifies vision, language reasoning and native robot-action tokens in a Qwen3.5-9B autoregressive stream, with a frozen FSQ action tokenizer/decoder; raw camera and measured bimanual robot state feed a fixed execution interface at 6 Hz (30 Hz control). Long-context operation uses hybrid attention and eviction; DFlash2 is a speculative token drafter, not an external planner. Agentic DAgger and joint reasoning/action RL are training mechanisms, not persistent test-time self-evolution. RoboDojo-RC Tier 1 reports 53.5% milestone score (not binary success) on real hardware; Ember0 reports 44.7% subtask score and about 130 ms mean action-prediction latency (not physical reaction time). Paper, code, weights and interactive demo released. Distinct from ORA: Open Robot-Use Agents.",
+    "authors": [
+      "Haoru Xue",
+      "Tonghe Zhang",
+      "Douglas Chen",
+      "Wenli Xiao",
+      "Chaoyi Pan",
+      "Ziqi Pang",
+      "Toru Lin",
+      "Sumedh Sontakke",
+      "Max Fu",
+      "Ken Goldberg",
+      "Pieter Abbeel",
+      "Rocky Duan",
+      "Peter Chen",
+      "Max Simchowitz",
+      "Shankar Sastry",
+      "Guanya Shi"
+    ]
   },
   {
     "id": "mady2026dexscale",
@@ -19309,5 +19327,31 @@
       }
     ],
     "scope_note": "Qwen3.5-9B writes executable Python subgoals from RGB and robot state, uses supplied calibrated multi-view triangulation and planar grounding, object-relative motion and guarded event-bounded execution with state-versioned memory. CPT, SFT and guarded Step-GRPO with consolidation update model weights; not retained autonomous harness evolution. Separate benchmark-post-trained checkpoints: RoboDojo-Sim five-dimension macro SR 51.3% / score 59.8 (6,300 episodes), excluding Open SR 52.9% / score 61.7; LIBERO-series mean SR 84.4% (95.8 LIBERO, 74.2 PRO, 83.3 Plus). Not zero-shot Agent results or one unified checkpoint. Four qualitative Tianji Marvin M6 physical demos; no aggregate real-robot SR. Code, checkpoints (CPT and three benchmark-specific), and training archives released."
+  },
+  {
+    "id": "zhang2026dreamone",
+    "short_name": "DreamOne",
+    "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+    "authors": [
+      "Junyu Zhang",
+      "Mingtong Zhang",
+      "Runpei Dong",
+      "Xialin He",
+      "Edison Zhu",
+      "Yuchen Zhou",
+      "Saurabh Gupta",
+      "C. Karen Liu",
+      "Dhruv Shah",
+      "Huan Zhang",
+      "Jiayuan Mao"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.51192",
+    "source_type": "Paper",
+    "categories": [
+      "Self-Evolver / Model"
+    ],
+    "project_url": "https://projects.thelabone.org/dreamone/",
+    "scope_note": "A unified WAM augments task instructions, samples candidate video futures for unseen tasks and uses its own video understanding to accept successful imagined rollouts; selected dreams drive test-time finetuning and an updated video generator produces the next iteration. This retained model-weight change is self-evolution rather than ordinary action-policy training. Original source demonstrations and their action labels remain in the action loss; no additional target-action labels or physical interaction are used. Cosmos3-Nano LIBERO-OOD mean success 5.0% to 25.1% to 38.3% after two iterations (disjoint reset seeds); on 11 unseen Franka tasks over 110 trials, mean success 29.1% to 69.1%. Self-rewarding is imperfect: human filtering yields 34.5% LIBERO-OOD versus 25.1% self-filtering. Standard WAM variant VPP2 uses external Qwen3-VL critic."
   }
 ]
